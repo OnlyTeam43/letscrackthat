@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#17253E"/>
+      <stop offset="100%" stop-color="#203657"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7B9DC2" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#grid)"/>
+  <!-- Architectural isometric planes -->
+  <g transform="translate(300 570)">
+    <polygon points="0,-145 210,-55 0,35 -210,-55" fill="#7B9DC2" fill-opacity="0.2" stroke="#F2EDE2" stroke-opacity="0.35" stroke-width="1.5"/>
+    <polygon points="0,-85 210,5 0,95 -210,5" fill="#2A4770" fill-opacity="0.88" stroke="#7B9DC2" stroke-opacity="0.55" stroke-width="1.5"/>
+    <polygon points="0,-25 210,65 0,155 -210,65" fill="#DF9B3B" fill-opacity="0.92"/>
+    <polygon points="-210,65 0,155 0,175 -210,85" fill="#A96F20"/>
+    <polygon points="210,65 0,155 0,175 210,85" fill="#C4832A"/>
+    <!-- Vertical data flow lines -->
+    <g stroke="#F2EDE2" stroke-width="1.8" stroke-dasharray="5 6" stroke-opacity="0.72">
+      <line x1="-110" y1="-55" x2="-110" y2="35"/>
+      <line x1="0" y1="-125" x2="0" y2="120"/>
+      <line x1="110" y1="-55" x2="110" y2="35"/>
+    </g>
+    <!-- Nodes -->
+    <circle cx="-110" cy="-55" r="9" fill="#F2EDE2"/>
+    <circle cx="0" cy="-125" r="12" fill="#DF9B3B" stroke="#F2EDE2" stroke-width="2.5"/>
+    <circle cx="110" cy="-55" r="9" fill="#F2EDE2"/>
+    <circle cx="-110" cy="5" r="7" fill="#7B9DC2" stroke="#F2EDE2" stroke-width="2"/>
+    <circle cx="110" cy="5" r="7" fill="#7B9DC2" stroke="#F2EDE2" stroke-width="2"/>
+    <circle cx="0" cy="65" r="10" fill="#17253E" stroke="#F2EDE2" stroke-width="2"/>
+  </g>
+  <!-- Outer subtle frame arcs -->
+  <circle cx="300" cy="540" r="245" fill="none" stroke="#F2EDE2" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="300" cy="540" r="290" fill="none" stroke="#7B9DC2" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 8"/>
+</svg>
