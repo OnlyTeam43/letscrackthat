@@ -127,32 +127,6 @@ a {
   gap: 12px;
 }
 
-.currency-switch {
-  display: inline-flex;
-  padding: 3px;
-  border-radius: 999px;
-  background: var(--paper-2);
-  border: 1px solid var(--line);
-}
-
-.currency-btn {
-  border: none;
-  background: transparent;
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: var(--ink-muted);
-  transition: all 0.16s ease;
-}
-
-.currency-btn.active {
-  background: var(--surface);
-  color: var(--ink);
-  box-shadow: 0 1px 4px rgba(20, 33, 29, 0.1);
-}
-
 .cart-trigger {
   display: inline-flex;
   align-items: center;

@@ -6,7 +6,7 @@ Live target: **https://letscrackthat.vercel.app**
 
 ## Features
 - Editorial single-page catalog with 6 illustrated educational ebooks
-- Live category filtering, search, sorting, and USD/INR currency toggle
+- Live category filtering, search, and sorting (INR pricing)
 - Interactive **Look Inside** preview modal with sample chapter excerpts, table of contents, and revealable active-recall drills
 - All-Access **Starter Bundle** banner (40% savings)
 - Slide-over **Reading Bag** drawer with promo code support (`CRACK20` for 20% off)

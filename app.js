@@ -16,8 +16,6 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
     reviews: 1284,
-    priceUSD: 14,
-    wasUSD: 24,
     priceINR: 349,
     wasINR: 599,
     coverClass: 'cover-calculus',
@@ -53,8 +51,6 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
     reviews: 942,
-    priceUSD: 18,
-    wasUSD: 29,
     priceINR: 449,
     wasINR: 799,
     coverClass: 'cover-algorithms',
@@ -90,8 +86,6 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.8,
     reviews: 716,
-    priceUSD: 15,
-    wasUSD: 25,
     priceINR: 399,
     wasINR: 699,
     coverClass: 'cover-chemistry',
@@ -127,8 +121,6 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
     reviews: 608,
-    priceUSD: 17,
-    wasUSD: 28,
     priceINR: 429,
     wasINR: 749,
     coverClass: 'cover-systems',
@@ -164,8 +156,6 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.8,
     reviews: 534,
-    priceUSD: 12,
-    wasUSD: 19,
     priceINR: 299,
     wasINR: 499,
     coverClass: 'cover-focus',
@@ -201,8 +191,6 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.8,
     reviews: 889,
-    priceUSD: 14,
-    wasUSD: 22,
     priceINR: 349,
     wasINR: 599,
     coverClass: 'cover-quant',
@@ -232,8 +220,6 @@ const BUNDLE = {
   title: 'Complete Crack-It Starter Bundle',
   subtitle: 'Calculus + Algorithms + System Design + 18 Cheat Sheets',
   category: 'Bundle · 3 Ebooks',
-  priceUSD: 29,
-  wasUSD: 49,
   priceINR: 699,
   wasINR: 1297,
   image: 'assets/cover-calculus.jpg',
@@ -241,7 +227,6 @@ const BUNDLE = {
 };
 
 const state = {
-  currency: 'USD',
   category: 'All',
   search: '',
   sort: 'featured',
@@ -252,22 +237,16 @@ const state = {
 };
 
 // Format helper
-function formatPrice(usd, inr) {
-  if (state.currency === 'INR') {
-    return `₹${inr.toLocaleString('en-IN')}`;
-  }
-  return `$${usd}`;
+function formatPrice(inr) {
+  return `₹${Math.round(inr).toLocaleString('en-IN')}`;
 }
 
 function getItemPrice(item) {
-  return state.currency === 'INR' ? item.priceINR : item.priceUSD;
+  return item.priceINR;
 }
 
 function formatAmount(amount) {
-  if (state.currency === 'INR') {
-    return `₹${Math.round(amount).toLocaleString('en-IN')}`;
-  }
-  return `$${amount.toFixed(2).replace(/\.00$/, '')}`;
+  return `₹${Math.round(amount).toLocaleString('en-IN')}`;
 }
 
 // DOM refs
@@ -328,8 +307,8 @@ function removeFromCart(id) {
 }
 
 function updateBundleButton() {
-  bundlePriceEl.textContent = formatPrice(BUNDLE.priceUSD, BUNDLE.priceINR);
-  bundleWasEl.textContent = formatPrice(BUNDLE.wasUSD, BUNDLE.wasINR);
+  bundlePriceEl.textContent = formatPrice(BUNDLE.priceINR);
+  bundleWasEl.textContent = formatPrice(BUNDLE.wasINR);
   if (isInCart(BUNDLE.id)) {
     addBundleBtn.textContent = 'Bundle in Bag ✓';
   } else {
@@ -406,8 +385,8 @@ function renderBooks() {
 
         <div class="book-foot">
           <div class="price-block">
-            <span class="price-now">${formatPrice(book.priceUSD, book.priceINR)}</span>
-            <span class="price-old">${formatPrice(book.wasUSD, book.wasINR)}</span>
+            <span class="price-now">${formatPrice(book.priceINR)}</span>
+            <span class="price-old">${formatPrice(book.wasINR)}</span>
           </div>
           <div class="card-actions">
             <button type="button" class="btn btn-outline btn-sm" data-preview="${book.id}">Preview</button>
@@ -478,8 +457,8 @@ function openPreview(bookId) {
 
         <div class="preview-footer">
           <div class="price-block">
-            <span class="price-now">${formatPrice(book.priceUSD, book.priceINR)}</span>
-            <span class="price-old">${formatPrice(book.wasUSD, book.wasINR)}</span>
+            <span class="price-now">${formatPrice(book.priceINR)}</span>
+            <span class="price-old">${formatPrice(book.wasINR)}</span>
           </div>
           <div class="card-actions">
             <button type="button" class="btn ${added ? 'btn-in-cart' : 'btn-accent'}" id="modalAddBtn">
@@ -709,7 +688,7 @@ function updateCartUI() {
             <div class="cart-item-meta">${escapeHtml(item.category)} &middot; PDF + EPUB</div>
           </div>
           <div class="cart-item-right">
-            <span class="cart-item-price">${formatPrice(item.priceUSD, item.priceINR)}</span>
+            <span class="cart-item-price">${formatPrice(item.priceINR)}</span>
             <button type="button" class="remove-btn" data-remove="${item.id}">Remove</button>
           </div>
         </div>
@@ -773,20 +752,6 @@ function escapeHtml(str) {
 }
 
 // Wire Events
-document.querySelectorAll('.currency-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    state.currency = btn.dataset.currency;
-    document.querySelectorAll('.currency-btn').forEach(b => {
-      const active = b.dataset.currency === state.currency;
-      b.classList.toggle('active', active);
-      b.setAttribute('aria-pressed', String(active));
-    });
-    renderBooks();
-    updateBundleButton();
-    updateCartUI();
-  });
-});
-
 document.querySelectorAll('.pill').forEach(pill => {
   pill.addEventListener('click', () => {
     state.category = pill.dataset.category;
