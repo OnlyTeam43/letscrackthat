@@ -548,10 +548,12 @@ a {
 
 .cover-kicker {
   font-family: var(--font-mono);
-  font-size: 0.63rem;
-  letter-spacing: 0.09em;
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: rgba(250, 246, 238, 0.82);
+  line-height: 1.25;
+  padding-right: 76px;
   margin-bottom: 8px;
 }
 
@@ -1740,8 +1742,7 @@ a {
 .toast {
   position: fixed;
   bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 24px;
   z-index: 90;
   background: var(--ink);
   color: var(--paper);
