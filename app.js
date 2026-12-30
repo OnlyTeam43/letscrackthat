@@ -504,13 +504,13 @@ const EBOOKS = [
     subject: 'Physics',
     title: 'JEE Main Physics — English Medium',
     coverTitle: 'JEE Main Physics',
-    subtitle: 'Mechanics, Electromagnetism, Optics & Modern Physics.',
+    subtitle: '20 units · 122 chapter PYQs · 4 mixed tests + keys.',
     author: 'English Medium · PCM Book 1',
     category: 'JEE Main · English',
     tier: 'PCM Book 1 of 3',
     badge: 'Physics',
-    pages: 210,
-    formats: ['PDF', 'EPUB'],
+    pages: 83,
+    formats: ['PDF'],
     rating: 4.9,
     reviews: 1120,
     priceINR: 199,
@@ -518,23 +518,24 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-systems',
     image: 'assets/cover-systems.svg',
-    summary: 'Free-body intuition, work-energy shortcuts, pure rolling, electrostatics, and Modern Physics numericals + sorted PYQs.',
-    formulaChip: String.raw`\(E_n = -13.6\frac{Z^2}{n^2}\,\text{eV}, \quad \lambda = \frac{h}{\sqrt{2mK}}\)`,
+    summary: 'Real Jan & Apr 2026 weightage analysis across 20 units (475 Qs / 19 shifts), 122 chapter PYQs with solutions, 4 full mixed tests (100 marks each), and answer keys.',
+    formulaChip: String.raw`\(\frac{1}{f} = (n-1)\left(\frac{1}{R_1}-\frac{1}{R_2}\right), \quad E_n = -13.6\frac{Z^2}{n^2}\,\text{eV}\)`,
     toc: [
-      '01. Kinematics, Projectile & Relative Motion',
-      '02. NLM, Work-Energy & Pulley Constraints',
-      '03. Rotational Dynamics & Pure Rolling',
-      '04. Electrostatics, Capacitors & Current',
-      '05. Magnetism, EMI & AC Circuits',
-      '06. Optics, Modern Physics & Semiconductors'
+      '01. Set 1 (101 Jan Qs): Optics, Electrostatics, Solids & Liquids, Rotation, Current',
+      '02. Set 2 (65 Jan Qs): EMI & AC, Oscillations/Waves, Atoms/Nuclei, Magnetism, Units',
+      '03. Set 3 (47 Jan Qs): KTG, EM Waves, Kinematics, Electronic Devices, Laws of Motion',
+      '04. Set 4 (37 Jan Qs): Thermo, Dual Nature, WEP, Experimental Skills, Gravitation',
+      '05. Shift-by-Shift Weightage & Trend Analysis (pp. 2–4)',
+      '06. Solutions (pp. 44–50), 4 Mixed Tests (pp. 51–82) & Keys (p. 83)'
     ],
-    excerptTitle: 'Modern Physics & Pure Rolling High-Yield Recall',
+    excerptTitle: 'Sample — Unit 01 Optics (56 of 475 Qs in 2026)',
     excerpt: [
-      String.raw`Whenever initial/final heights or spring compression appear on a curved track, apply \(K_i + U_i + W_{\text{other}} = K_f + U_f\) once instead of integrating forces.`
+      'Revision tip: Draw the image of each endpoint separately. For interference, convert path difference to phase.',
+      String.raw`<strong>Jan 2026:</strong> 30 Qs (3.00/shift) &middot; <strong>Apr 2026:</strong> 26 Qs (2.89/shift) &middot; First 10 units cover 166 of 250 Jan questions.`
     ],
-    callout: String.raw`\[K_{\text{total}} = \frac{1}{2}mv_{\text{cm}}^2\!\left(1 + \frac{k^2}{R^2}\right), \qquad \lambda = \frac{h}{\sqrt{2mK}}\]`,
-    drillQ: 'A solid sphere and a ring roll down the same incline from rest without slipping. Which reaches the bottom first?',
-    drillA: String.raw`The solid sphere, because \(\dfrac{k^2}{R^2} = \dfrac{2}{5} < 1\).`
+    callout: String.raw`\[\frac{1}{f} = (n - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right), \qquad \text{Central max width} = \frac{2D\lambda}{a}\]`,
+    drillQ: String.raw`<strong>Real PYQ (4 Apr 2026 · Shift 2 · Q41):</strong> A convex lens made of glass (\(n = 1.4\)) has equal radius of curvature on both sides. What is \(f / R\)? (1) 0.5 &nbsp;(2) 2.5 &nbsp;(3) 0.8 &nbsp;(4) 1.25`,
+    drillA: String.raw`<strong>(4) \(1.25\)</strong>! The two radii have opposite signs: \(\dfrac{1}{f} = 0.4\!\left(\dfrac{2}{R}\right) = \dfrac{0.8}{R} \implies \dfrac{f}{R} = 1.25\).`
   },
   {
     id: 'jee-en-chemistry',
@@ -756,7 +757,7 @@ const BUNDLES = [
     image: 'assets/cover-calculus.jpg',
     isBundle: true,
     included: [
-      'JEE Main Physics — English Medium (210 pages)',
+      'JEE Main Physics — English Medium (83 pages · 20 units · 122 PYQs · 4 tests)',
       'JEE Main Chemistry — English Medium (204 pages)',
       'JEE Main Mathematics — English Medium (228 pages)'
     ]
