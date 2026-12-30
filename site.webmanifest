@@ -1,0 +1,22 @@
+{
+  "name": "Let's Crack That",
+  "short_name": "Let's Crack That",
+  "description": "Study ebooks for Class 10th, Class 12th (CBSE English & MP Board Hindi Medium), and JEE Main — ₹100, ₹199, and ₹300.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#14211D",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/OnlyTeam43/letscrackthat@main/assets/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

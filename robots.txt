@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://letscrackthat.vercel.app/sitemap.xml
