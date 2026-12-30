@@ -494,21 +494,21 @@ const EBOOKS = [
     drillA: String.raw`\(\dfrac{\pi}{4}\)।`
   },
 
-  // ========== JEE MAIN · ENGLISH MEDIUM PCM (3 BOOKS) ==========
+  // ========== JEE MAIN · ENGLISH MEDIUM PCM (3 BOOKS · LAST BOOST SERIES) ==========
   {
     id: 'jee-en-physics',
     track: 'jee',
     board: 'English Medium',
-    boardLabel: 'JEE · English Medium',
+    boardLabel: 'Last Boost · English',
     boardClass: 'medium-cbse',
     subject: 'Physics',
-    title: 'JEE Main Physics — English Medium',
-    coverTitle: 'JEE Main Physics',
-    subtitle: '20 units · 122 chapter PYQs · 4 mixed tests + keys.',
-    author: 'English Medium · PCM Book 1',
-    category: 'JEE Main · English',
-    tier: 'PCM Book 1 of 3',
-    badge: 'Physics',
+    title: 'Physics — JEE Main 2027 Booster',
+    coverTitle: 'Physics Booster',
+    subtitle: '83 pp · 20 units · 222 PYQs · 4 mixed tests.',
+    author: 'Last Boost Series · English Medium',
+    category: 'JEE Main 2027 · Last Boost',
+    tier: 'Book 01 of 03',
+    badge: 'Last Boost',
     pages: 83,
     formats: ['PDF'],
     rating: 4.9,
@@ -518,20 +518,30 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-systems',
     image: 'assets/cover-systems.svg',
-    summary: 'Real Jan & Apr 2026 weightage analysis across 20 units (475 Qs / 19 shifts), 122 chapter PYQs with solutions, 4 full mixed tests (100 marks each), and answer keys.',
+    summary: 'Know the formulas but struggle to solve questions? Turn your concepts into marks with high-weightage chapters, essential formulas, real exam questions and focused practice. Make every hour of your final revision count.',
+    specs: [
+      '83 pages',
+      '20 syllabus units',
+      '222 previous-year questions',
+      '122 chapter-wise PYQs with solutions',
+      '4 mixed practice tests',
+      'Chapter-wise weightage analysis',
+      'Important formulas and diagrams',
+      'English medium · Digital PDF'
+    ],
     formulaChip: String.raw`\(\frac{1}{f} = (n-1)\left(\frac{1}{R_1}-\frac{1}{R_2}\right), \quad E_n = -13.6\frac{Z^2}{n^2}\,\text{eV}\)`,
     toc: [
       '01. Set 1 (101 Jan Qs): Optics, Electrostatics, Solids & Liquids, Rotation, Current',
       '02. Set 2 (65 Jan Qs): EMI & AC, Oscillations/Waves, Atoms/Nuclei, Magnetism, Units',
       '03. Set 3 (47 Jan Qs): KTG, EM Waves, Kinematics, Electronic Devices, Laws of Motion',
       '04. Set 4 (37 Jan Qs): Thermo, Dual Nature, WEP, Experimental Skills, Gravitation',
-      '05. Shift-by-Shift Weightage & Trend Analysis (pp. 2–4)',
+      '05. Weightage & Trend Analysis (pp. 2–4)',
       '06. Solutions (pp. 44–50), 4 Mixed Tests (pp. 51–82) & Keys (p. 83)'
     ],
     excerptTitle: 'Sample — Unit 01 Optics (56 of 475 Qs in 2026)',
     excerpt: [
       'Revision tip: Draw the image of each endpoint separately. For interference, convert path difference to phase.',
-      String.raw`<strong>Jan 2026:</strong> 30 Qs (3.00/shift) &middot; <strong>Apr 2026:</strong> 26 Qs (2.89/shift) &middot; First 10 units cover 166 of 250 Jan questions.`
+      String.raw`<strong>Jan 2026:</strong> 30 Qs (3.00/shift) &middot; <strong>Apr 2026:</strong> 26 Qs (2.89/shift) &middot; First 5 units cover 101 of 250 Jan questions.`
     ],
     callout: String.raw`\[\frac{1}{f} = (n - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right), \qquad \text{Central max width} = \frac{2D\lambda}{a}\]`,
     drillQ: String.raw`<strong>Real PYQ (4 Apr 2026 · Shift 2 · Q41):</strong> A convex lens made of glass (\(n = 1.4\)) has equal radius of curvature on both sides. What is \(f / R\)? (1) 0.5 &nbsp;(2) 2.5 &nbsp;(3) 0.8 &nbsp;(4) 1.25`,
@@ -541,18 +551,18 @@ const EBOOKS = [
     id: 'jee-en-chemistry',
     track: 'jee',
     board: 'English Medium',
-    boardLabel: 'JEE · English Medium',
+    boardLabel: 'Last Boost · English',
     boardClass: 'medium-cbse',
     subject: 'Chemistry',
-    title: 'JEE Main Chemistry — English Medium',
-    coverTitle: 'JEE Main Chemistry',
-    subtitle: 'Physical numericals, Inorganic trends & Organic maps.',
-    author: 'English Medium · PCM Book 2',
-    category: 'JEE Main · English',
-    tier: 'PCM Book 2 of 3',
-    badge: 'Chemistry',
-    pages: 204,
-    formats: ['PDF', 'EPUB'],
+    title: 'Chemistry — JEE Main 2027 Booster',
+    coverTitle: 'Chemistry Booster',
+    subtitle: '95 pp · 20 units · 225 PYQs · 4 mixed tests.',
+    author: 'Last Boost Series · English Medium',
+    category: 'JEE Main 2027 · Last Boost',
+    tier: 'Book 02 of 03',
+    badge: 'Last Boost',
+    pages: 95,
+    formats: ['PDF'],
     rating: 4.9,
     reviews: 1045,
     priceINR: 199,
@@ -560,40 +570,51 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-chemistry cover-tint-navy',
     image: 'assets/cover-chemistry.jpg',
-    summary: 'Rapid physical chemistry sheets, coordination crystal-field trends, and complete organic mechanism roadmaps.',
-    formulaChip: String.raw`\(\Delta G^\circ = -RT\ln K_{\text{eq}}\)`,
+    summary: 'Too many reactions, formulas and facts to remember? Discover what deserves your attention first. Revise Physical, Organic and Inorganic Chemistry through chapter-wise analysis, important concepts and real exam questions.',
+    specs: [
+      '95 pages',
+      '20 syllabus units',
+      '225 previous-year questions',
+      '125 chapter-wise PYQs with solutions',
+      '4 mixed practice tests',
+      'Chemical reactions and molecular structures',
+      'Important formulas and revision charts',
+      'English medium · Digital PDF'
+    ],
+    formulaChip: String.raw`\(\mu_{\text{so}} = \sqrt{n(n+2)}\,\mu_{\text{B}}, \quad \Delta G^\circ = -RT\ln K\)`,
     toc: [
-      '01. Mole Concept, Thermodynamics & Equilibrium',
-      '02. Electrochemistry & Chemical Kinetics',
-      '03. Chemical Bonding & Periodic Exceptions',
-      '04. Coordination Compounds (VBT / CFT)',
-      '05. GOC, Isomerism & Reaction Mechanisms',
-      '06. Biomolecules & Practical Organic Tests'
+      '01. Set 1 (89 Jan Qs): Coordination, Oxygen Compounds, Redox/Electrochem, Nitrogen, Atomic Structure',
+      '02. Set 2 (68 Jan Qs): GOC, Solutions, Mole Concept, Hydrocarbons, Chemical Kinetics',
+      '03. Set 3 (57 Jan Qs): Chemical Thermo, Bonding, Equilibrium, d-/f-Block, p-Block',
+      '04. Set 4 (36 Jan Qs): Biomolecules, Periodicity, Purification, Practical Chem, Halogen',
+      '05. Weightage & Trend Analysis (pp. 2–4)',
+      '06. Solutions (pp. 50–58), 4 Mixed Tests (pp. 59–94) & Keys (p. 95)'
     ],
-    excerptTitle: 'Thermodynamics & Equilibrium Connection',
+    excerptTitle: 'Sample — Unit 01 Coordination Compounds (40 of 475 Qs in 2026)',
     excerpt: [
-      String.raw`At equilibrium \(\Delta G = 0\), giving a direct bridge between standard cell potential \(E^\circ\) and the equilibrium constant \(K_{\text{eq}}\).`
+      'Revision tip: Compare unpaired electrons and ligand field strength before ranking magnetic moment or absorption frequency.',
+      String.raw`<strong>Jan 2026:</strong> 23 Qs (2.30/shift) &middot; <strong>Apr 2026:</strong> 17 Qs (1.89/shift) &middot; First 10 units cover 157 of 250 Jan questions.`
     ],
-    callout: String.raw`\[\Delta G^\circ = -nFE^\circ = -RT\ln K_{\text{eq}}, \qquad k = A e^{-E_a/(RT)}\]`,
-    drillQ: String.raw`What is the bond order of \(\text{O}_2^+\) using Molecular Orbital Theory?`,
-    drillA: String.raw`\(2.5\)! Removing one antibonding electron increases bond order from \(2.0\) to \(2.5\).`
+    callout: String.raw`\[\mu_{\text{so}} = \sqrt{n(n+2)}\,\mu_{\text{B}}, \qquad E_{\text{cell}} = E^\circ_{\text{cell}} - \frac{0.05916\,\text{V}}{n}\log_{10} Q\]`,
+    drillQ: String.raw`<strong>Real PYQ (2 Apr 2026 · Shift 2 · Q61):</strong> Which complexes exhibit coordination isomerism? A. \([\text{Ag}(\text{NH}_3)_2][\text{Ag}(\text{CN})_2]\) &nbsp;B. \([\text{Co}(\text{NH}_3)_6][\text{Cr}(\text{CN})_6]\) &nbsp;C. \([\text{Co}(\text{NH}_3)_6][\text{Co}(\text{CN})_6]\) &nbsp;D. \([\text{Fe}(\text{NH}_3)_6][\text{Co}(\text{CN})_6]\) &nbsp;E. \([\text{Co}(\text{NH}_3)_6][\text{Fe}(\text{CN})_6]\) &mdash; (1) B, C and D &nbsp;(2) B, D and E &nbsp;(3) A, C and D &nbsp;(4) C, D and E`,
+    drillA: String.raw`<strong>(2) B, D and E Only!</strong> In B, D and E, exchanging ligands between different metal centres gives distinct salts.`
   },
   {
     id: 'jee-en-maths',
     track: 'jee',
     board: 'English Medium',
-    boardLabel: 'JEE · English Medium',
+    boardLabel: 'Last Boost · English',
     boardClass: 'medium-cbse',
     subject: 'Mathematics',
-    title: 'JEE Main Mathematics — English Medium',
-    coverTitle: 'JEE Main Mathematics',
-    subtitle: 'Calculus, Algebra, Coordinate & Vectors 3D + PYQs.',
-    author: 'English Medium · PCM Book 3',
-    category: 'JEE Main · English',
-    tier: 'PCM Book 3 of 3',
-    badge: 'Maths',
-    pages: 228,
-    formats: ['PDF', 'EPUB'],
+    title: 'Mathematics — JEE Main 2027 Booster',
+    coverTitle: 'Mathematics Booster',
+    subtitle: '65 pp · 14 units · 225 PYQs · 4 mixed tests.',
+    author: 'Last Boost Series · English Medium',
+    category: 'JEE Main 2027 · Last Boost',
+    tier: 'Book 03 of 03',
+    badge: 'Last Boost',
+    pages: 65,
+    formats: ['PDF'],
     rating: 4.9,
     reviews: 1298,
     priceINR: 199,
@@ -601,23 +622,34 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-calculus',
     image: 'assets/cover-calculus.jpg',
-    summary: 'High-scoring JEE Main Maths techniques, standard limits, conic tangents, vectors/3D shortcuts, and sorted PYQs.',
-    formulaChip: String.raw`\(\lim_{x\to 0}\frac{\sin x}{x} = 1, \quad \vec{a}\cdot(\vec{b}\times\vec{c})\)`,
+    summary: 'Spending too much time on difficult questions? Learn to prioritise chapters, recognise question patterns and improve your problem-solving speed through carefully organised PYQs, concise solutions and timed practice tests.',
+    specs: [
+      '65 pages',
+      '14 syllabus units',
+      '225 previous-year questions',
+      '125 chapter-wise PYQs with solutions',
+      '4 mixed practice tests',
+      'Mathematical graphs and diagrams',
+      'LaTeX-formatted formulas and equations',
+      'English medium · Digital PDF'
+    ],
+    formulaChip: String.raw`\(d = \frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}, \quad \int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx\)`,
     toc: [
-      '01. Sequences, Quadratics & Binomial Theorem',
-      '02. Matrices, Determinants & Cramer Shortcuts',
-      '03. Limits, Continuity & L’Hôpital Tricks',
-      '04. Definite Integration & Area Under Curves',
-      '05. Straight Lines, Circles & Conic Sections',
-      '06. Vectors, 3D Geometry & Statistics'
+      '01. Set 1 (110 Jan Qs): Coordinate Geometry, Integral Calculus, Sets/Relations/Functions, Complex & Quadratics',
+      '02. Set 2 (67 Jan Qs): Sequences & Series, Differential Calculus, Statistics & Probability, Trigonometry',
+      '03. Set 3 (43 Jan Qs): Matrices & Determinants, Vector Algebra, 3D Geometry',
+      '04. Set 4 (30 Jan Qs): Permutations & Combinations, Differential Equations, Binomial Theorem',
+      '05. Weightage & Trend Analysis (pp. 2–4)',
+      '06. Solutions (pp. 35–44), 4 Mixed Tests (pp. 45–64) & Keys (p. 65)'
     ],
-    excerptTitle: 'Shortest Distance Between Skew Lines in 3D',
+    excerptTitle: 'Sample — Unit 01 Coordinate Geometry (73 of 475 Qs in 2026)',
     excerpt: [
-      String.raw`Write both lines in vector form \(\vec{r} = \vec{a}_i + \lambda \vec{b}_i\). Project \((\vec{a}_2 - \vec{a}_1)\) onto the common normal \(\vec{b}_1 \times \vec{b}_2\).`
+      'Revision tip: The first 4 units accounted for 110 of 250 Maths questions in Jan 2026; the first 8 covered 177 (~18 per shift).',
+      String.raw`<strong>Jan 2026:</strong> 39 Qs (3.90/shift) &middot; <strong>Apr 2026:</strong> 34 Qs (3.78/shift) &middot; Includes graphs, diagrams &amp; LaTeX equations.`
     ],
-    callout: String.raw`\[d = \left|\frac{(\vec{a}_2 - \vec{a}_1)\cdot(\vec{b}_1 \times \vec{b}_2)}{|\vec{b}_1 \times \vec{b}_2|}\right|\]`,
-    drillQ: String.raw`What is the maximum value of \(n(A \cup B)\) if \(n(A) = 15\) and \(n(B) = 20\)?`,
-    drillA: String.raw`\(35\) (when \(A\) and \(B\) are disjoint, so \(n(A\cap B)=0\)).`
+    callout: String.raw`\[d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}, \qquad \int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx\]`,
+    drillQ: String.raw`<strong>Real PYQ (2 Apr 2026 · Shift 1 · Q9):</strong> A triangle has side midpoints \(\left(\frac{5}{2}, 7\right)\), \(\left(\frac{5}{2}, 3\right)\) and \((4, 5)\). If its incentre is \((h, k)\), find \(3h + k\). (1) 11 &nbsp;(2) 12 &nbsp;(3) 13 &nbsp;(4) 14`,
+    drillA: String.raw`<strong>(3) \(13\)!</strong> Recover vertices \((1, 5), (4, 1), (4, 9)\) by adding two midpoints and subtracting the third. Weighting by opposite sides \(8, 5, 5\) gives \((h, k) = \left(\frac{8}{3}, 5\right)\), hence \(3h + k = 13\).`
   },
 
   // ========== JEE MAIN · HINDI MEDIUM (HINGLISH — NOT PURE HINDI) PCM (3 BOOKS) ==========
@@ -749,17 +781,17 @@ const EBOOKS = [
 const BUNDLES = [
   {
     id: 'bundle-jee-english',
-    title: 'JEE Main PCM Bundle — English Medium (3 Books)',
-    subtitle: 'Physics + Chemistry + Mathematics (Full English Edition)',
-    category: 'JEE Main Bundle · 3 PCM Books',
+    title: 'Complete PCM Combo — JEE Main 2027 (English)',
+    subtitle: 'Last Boost Series · 3 Digital PDFs · 243 pages · 672 PYQs · 12 tests',
+    category: 'Last Boost Combo · 3 Digital PDFs',
     priceINR: 499,
     wasINR: 597,
     image: 'assets/cover-calculus.jpg',
     isBundle: true,
     included: [
-      'JEE Main Physics — English Medium (83 pages · 20 units · 122 PYQs · 4 tests)',
-      'JEE Main Chemistry — English Medium (204 pages)',
-      'JEE Main Mathematics — English Medium (228 pages)'
+      '01. Physics — JEE Main 2027 Booster (83 pp · 20 units · 222 PYQs · 4 tests)',
+      '02. Chemistry — JEE Main 2027 Booster (95 pp · 20 units · 225 PYQs · 4 tests)',
+      '03. Mathematics — JEE Main 2027 Booster (65 pp · 14 units · 225 PYQs · 4 tests)'
     ]
   },
   {
@@ -789,7 +821,7 @@ const BUNDLES = [
     included: [
       'Class 10 All-Subject Board Mastery (₹300)',
       'Class 12 Maths Mastery + 8-Yr PYQs (₹300)',
-      'JEE Main PCM Bundle — 3 English Books (₹499)'
+      'Complete PCM Combo — JEE Main 2027 (3 English PDFs · 243 pp, ₹499)'
     ]
   }
 ];
@@ -1045,6 +1077,14 @@ function openPreview(bookId) {
           <div class="excerpt-callout">${book.callout}</div>
         </div>
 
+        ${Array.isArray(book.specs) && book.specs.length ? `
+        <div class="preview-specs-box">
+          <h4>Specifications</h4>
+          <ul class="preview-specs-items">
+            ${book.specs.map(spec => `<li>${escapeHtml(spec)}</li>`).join('')}
+          </ul>
+        </div>` : ''}
+
         <div class="toc-box">
           <h4>Inside This Ebook</h4>
           <ul class="toc-list">
@@ -1292,7 +1332,7 @@ function updateCartUI() {
           <div class="cart-thumb"><img src="${item.image}" alt="${escapeHtml(item.title)}" /></div>
           <div>
             <div class="cart-item-title">${escapeHtml(item.title)}</div>
-            <div class="cart-item-meta">${escapeHtml(item.category)} &middot; PDF + EPUB</div>
+            <div class="cart-item-meta">${escapeHtml(item.category)} &middot; ${Array.isArray(item.formats) ? item.formats.join(' + ') : 'Digital PDF'}</div>
           </div>
           <div class="cart-item-right">
             <span class="cart-item-price">${formatPrice(item.priceINR)}</span>
