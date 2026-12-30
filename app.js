@@ -1,7 +1,7 @@
 /* ==========================================================
-   Let's Crack That — Class 10th, 12th (CBSE & MP Board) & JEE Main
-   15 ebooks: Class 10 (3 CBSE + 3 MP), Class 12 (3 CBSE + 3 MP), JEE (3)
-   All priced at ₹100, ₹199, ₹300
+   Let's Crack That — Multi-Page Catalog, Cart & KaTeX Engine
+   Pages: index.html, class-10.html, class-12.html, jee-main.html
+   Currency: INR (₹) only
    ========================================================== */
 
 const EBOOKS = [
@@ -28,23 +28,24 @@ const EBOOKS = [
     rawCover: true,
     coverClass: 'cover-raw',
     image: 'assets/cover-10th-cbse-maths.jpg',
-    summary: 'Don’t study everything — study what matters. High-weightage CBSE 2027 Maths chapters, proofs, and exam formulas.',
+    summary: 'High-weightage CBSE 2027 Maths chapters, step-by-step proofs, and crisp LaTeX formula sheets.',
+    formulaChip: String.raw`\(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\)`,
     toc: [
       '01. Quadratic Equations & Nature of Roots',
       '02. Triangles: BPT & Similarity Proofs',
       '03. Circles & Tangent Theorems',
       '04. Trigonometry Standard Values & Identities',
       '05. Surface Areas & Volumes Formulas',
-      '06. Exam-Morning Cheat Sheet'
+      '06. Exam-Morning Formula Sheet'
     ],
-    excerptTitle: 'Circle Theorem — Equal tangents from an external point',
+    excerptTitle: 'Circle Theorem & Quadratic Roots',
     excerpt: [
-      'Draw radii to both points of contact and connect the center O to the external point P. Both triangles are congruent by RHS, instantly proving tangent lengths PA = PB.',
-      'This single 6-line proof appears repeatedly in 3-mark CBSE Board sections.'
+      String.raw`For any quadratic \(ax^2 + bx + c = 0\) (\(a \neq 0\)), the discriminant \(D = b^2 - 4ac\) classifies the roots immediately before solving.`,
+      'Tangents from an external point P to a circle with center O form congruent right triangles by RHS, instantly proving PA = PB.'
     ],
-    callout: '∠OAP = ∠OBP = 90°  →  △OAP ≅ △OBP (RHS)  →  PA = PB',
-    drillQ: 'If two tangents from P to a circle with center O meet at 80°, what is ∠POA?',
-    drillA: '50°! ∠AOB = 180° − 80° = 100°, and OP bisects ∠AOB symmetrically, giving ∠POA = 50°.'
+    callout: String.raw`\[x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}, \qquad \triangle OAP \cong \triangle OBP \implies PA = PB\]`,
+    drillQ: String.raw`If two tangents from \(P\) to a circle with center \(O\) meet at \(80^\circ\), what is \(\angle POA\)?`,
+    drillA: String.raw`\(50^\circ\)! Since \(\angle AOB = 180^\circ - 80^\circ = 100^\circ\), and \(OP\) bisects \(\angle AOB\), we get \(\angle POA = 50^\circ\).`
   },
   {
     id: '10th-cbse-science',
@@ -68,7 +69,8 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-chemistry cover-tint-navy',
     image: 'assets/cover-chemistry.jpg',
-    summary: 'Step-by-step solved numericals, balanced equations, and clean labeled Bio diagrams aligned with NCERT 2027.',
+    summary: 'Step-by-step numericals, balanced equations, and labeled Bio diagrams aligned with NCERT 2027.',
+    formulaChip: String.raw`\(\frac{1}{f} = \frac{1}{v} + \frac{1}{u}, \quad V = IR\)`,
     toc: [
       '01. Chemical Reactions & Balanced Equations',
       '02. Acids, Bases, Salts & pH Scale',
@@ -77,14 +79,13 @@ const EBOOKS = [
       '05. Electricity & Magnetic Effects',
       '06. Competency & Case-Study Drills'
     ],
-    excerptTitle: 'Light — Sign convention for spherical mirrors',
+    excerptTitle: 'Light — Spherical Mirror Formula & Sign Convention',
     excerpt: [
-      'Place the mirror pole at origin (0,0) with light entering from the left. Every distance opposite the light is negative, so object distance u is always negative.',
-      'Above the principal axis is positive and inverted real images are negative.'
+      String.raw`Place the mirror pole at origin \((0,0)\) with light entering from the left. Every distance opposite the incident ray is negative, so object distance \(u\) is always negative.`
     ],
-    callout: '1/f = 1/v + 1/u   |   m = h\'/h = −v/u   (Concave f < 0, Convex f > 0)',
+    callout: String.raw`\[\frac{1}{f} = \frac{1}{v} + \frac{1}{u}, \qquad m = \frac{h'}{h} = -\frac{v}{u}\]`,
     drillQ: 'Where must an object stand before a concave mirror to produce a virtual, erect, magnified image?',
-    drillA: 'Between the Pole (P) and Principal Focus (F).'
+    drillA: String.raw`Between the Pole (\(P\)) and Principal Focus (\(F\)).`
   },
   {
     id: '10th-cbse-mastery',
@@ -109,6 +110,7 @@ const EBOOKS = [
     coverClass: 'cover-systems',
     image: 'assets/cover-systems.svg',
     summary: 'Full CBSE English Medium pack with marking-scheme solutions, SST timelines, and 5 years of solved board papers.',
+    formulaChip: String.raw`\(S_n = \frac{n}{2}\bigl[2a + (n-1)d\bigr]\)`,
     toc: [
       '01. Maths Important 3 & 5-Mark Proofs',
       '02. Science Assertion-Reason Drills',
@@ -117,11 +119,11 @@ const EBOOKS = [
       '05. English Writing Formats Checklist',
       '06. 5-Year Solved CBSE PYQ Sets'
     ],
-    excerptTitle: 'Exam Strategy — Full marks in Assertion-Reason',
+    excerptTitle: 'Arithmetic Progressions — Sum of First n Terms',
     excerpt: [
-      'Verify Statement A and Statement R independently as True or False before reading options. Only when both are True, test whether R directly explains why A occurs.'
+      String.raw`Always list \(a\), \(d\), and \(n\) clearly first for guaranteed step marks. Choose \(S_n = \frac{n}{2}(a + l)\) whenever the last term \(l\) is already given.`
     ],
-    callout: 'Verify A  →  Verify R  →  Test "A happened because R"',
+    callout: String.raw`\[a_n = a + (n-1)d, \qquad S_n = \frac{n}{2}\bigl[2a + (n-1)d\bigr] = \frac{n}{2}(a + l)\]`,
     drillQ: 'What earns step marks in a 3-mark numerical even if the final value slips?',
     drillA: 'Given data with SI units, the exact governing formula, and clean substitution steps.'
   },
@@ -149,7 +151,8 @@ const EBOOKS = [
     rawCover: true,
     coverClass: 'cover-raw',
     image: 'assets/cover-10th-mp-maths.jpg',
-    summary: 'MP बोर्ड 2027 ब्लूप्रिंट आधारित महत्वपूर्ण प्रमेय, सूत्र और हल किए गए प्रश्न — सरल हिन्दी माध्यम में।',
+    summary: 'MP बोर्ड 2027 ब्लूप्रिंट आधारित महत्वपूर्ण प्रमेय, LaTeX सूत्र और हल किए गए प्रश्न — सरल हिन्दी माध्यम में।',
+    formulaChip: String.raw`\(\sin^2\theta + \cos^2\theta = 1\)`,
     toc: [
       '01. वास्तविक संख्याएँ एवं बहुपद',
       '02. द्विघात समीकरण व विविक्तकर सूत्र',
@@ -158,14 +161,13 @@ const EBOOKS = [
       '05. पृष्ठीय क्षेत्रफल व आयतन',
       '06. परीक्षा की सुबह का सूत्र पत्रक'
     ],
-    excerptTitle: 'अध्याय 8 — त्रिकोणमिति मान सारणी याद करने की ट्रिक',
+    excerptTitle: 'अध्याय 8 — त्रिकोणमिति सर्वसमिकाएँ और विविक्तकर',
     excerpt: [
-      '0°, 30°, 45°, 60°, 90° के नीचे 0, 1, 2, 3, 4 लिखें, हर संख्या को 4 से भाग दें और वर्गमूल लें — sin θ की पूरी पंक्ति सेकंडों में तैयार हो जाएगी।',
-      'उसी पंक्ति को उल्टा लिखने पर cos θ और sin/cos से tan θ तुरंत मिल जाता है।'
+      String.raw`\(0^\circ, 30^\circ, 45^\circ, 60^\circ, 90^\circ\) के नीचे \(0, 1, 2, 3, 4\) लिखें, 4 से भाग देकर वर्गमूल लें — \(\sin\theta\) की पूरी पंक्ति सेकंडों में तैयार हो जाएगी।`
     ],
-    callout: 'sin²θ + cos²θ = 1   |   1 + tan²θ = sec²θ   |   D = b² − 4ac',
-    drillQ: 'यदि द्विघात समीकरण का विविक्तकर D = 0 हो, तो मूल कैसे होते हैं?',
-    drillA: 'दो बराबर वास्तविक मूल! दोनों मूल x = −b / 2a होते हैं।'
+    callout: String.raw`\[\sin^2\theta + \cos^2\theta = 1, \quad 1 + \tan^2\theta = \sec^2\theta, \quad D = b^2 - 4ac\]`,
+    drillQ: String.raw`यदि द्विघात समीकरण का विविक्तकर \(D = 0\) हो, तो मूल कैसे होते हैं?`,
+    drillA: String.raw`दो बराबर वास्तविक मूल! दोनों मूल \(x = -\dfrac{b}{2a}\) होते हैं।`
   },
   {
     id: '10th-mp-science',
@@ -190,6 +192,7 @@ const EBOOKS = [
     coverClass: 'cover-chemistry cover-tint-amber',
     image: 'assets/cover-chemistry.jpg',
     summary: 'सभी किरण आरेख, संतुलित रासायनिक समीकरण और नामांकित जीवविज्ञान चित्र — MP बोर्ड के अनुसार।',
+    formulaChip: String.raw`\(\frac{1}{f} = \frac{1}{v} - \frac{1}{u}, \quad P = VI\)`,
     toc: [
       '01. रासायनिक अभिक्रियाएँ एवं समीकरण',
       '02. अम्ल, क्षारक एवं लवण',
@@ -198,13 +201,13 @@ const EBOOKS = [
       '05. विद्युत व चुंबकीय प्रभाव',
       '06. महत्वपूर्ण वस्तुनिष्ठ प्रश्न'
     ],
-    excerptTitle: 'अध्याय 10 — गोलीय दर्पण की चिन्ह परिपाटी',
+    excerptTitle: 'अध्याय 10 — गोलीय दर्पण और आवर्धन सूत्र',
     excerpt: [
-      'ध्रुव को मूल बिंदु मानें। प्रकाश बाईं ओर से आता है, इसलिए वस्तु की दूरी (u) हमेशा ऋणात्मक ली जाती है।'
+      String.raw`ध्रुव को मूल बिंदु मानें। प्रकाश बाईं ओर से आता है, इसलिए वस्तु की दूरी \(u\) हमेशा ऋणात्मक ली जाती है।`
     ],
-    callout: '1/f = 1/v + 1/u   |   आवर्धन m = h\'/h = −v/u',
+    callout: String.raw`\[\frac{1}{f} = \frac{1}{v} + \frac{1}{u}, \qquad m = \frac{h'}{h} = -\frac{v}{u}\]`,
     drillQ: 'अवतल दर्पण से आभासी, सीधा व बड़ा प्रतिबिंब बनने के लिए वस्तु कहाँ रखें?',
-    drillA: 'ध्रुव (P) और मुख्य फोकस (F) के बीच।'
+    drillA: String.raw`ध्रुव (\(P\)) और मुख्य फोकस (\(F\)) के बीच।`
   },
   {
     id: '10th-mp-mastery',
@@ -229,6 +232,7 @@ const EBOOKS = [
     coverClass: 'cover-focus',
     image: 'assets/cover-focus.jpg',
     summary: '90%+ अंकों के लिए ब्लूप्रिंट अनुसार पूर्ण पैक — वस्तुनिष्ठ, दीर्घ उत्तरीय व पिछले 5 वर्षों के हल प्रश्नपत्र।',
+    formulaChip: String.raw`\(V = IR, \quad H = I^2Rt\)`,
     toc: [
       '01. गणित सम्पूर्ण हल प्रश्न',
       '02. विज्ञान महत्वपूर्ण चित्र व नियम',
@@ -237,13 +241,13 @@ const EBOOKS = [
       '05. हिन्दी व्याकरण व निबंध प्रारूप',
       '06. 5 वर्षों के हल प्रश्नपत्र (PYQs)'
     ],
-    excerptTitle: 'बोर्ड परीक्षा में पूर्ण अंक लाने की रणनीति',
+    excerptTitle: 'ओम का नियम व जूल तापन सूत्र',
     excerpt: [
-      'प्रत्येक संख्यात्मक उत्तर में पहले "दिया है", फिर मुख्य सूत्र, और अंत में मात्रक (SI Unit) लिखने से पूरे स्टेप मार्क्स पक्के होते हैं।'
+      'प्रत्येक संख्यात्मक उत्तर में पहले "दिया है", फिर मुख्य सूत्र, और अंत में SI मात्रक लिखने से पूरे स्टेप मार्क्स पक्के होते हैं।'
     ],
-    callout: 'दिया है  →  सूत्र  →  गणना  →  SI मात्रक सहित उत्तर',
+    callout: String.raw`\[V = IR, \qquad P = VI = I^2R = \frac{V^2}{R}, \qquad H = I^2Rt\]`,
     drillQ: 'ओम का नियम क्या कहता है?',
-    drillA: 'स्थिर ताप पर किसी चालक के सिरों के बीच विभवांतर (V), उसमें बहने वाली धारा (I) के समानुपाती होता है (V = IR)।'
+    drillA: String.raw`स्थिर ताप पर चालक के सिरों के बीच विभवांतर \(V\), उसमें प्रवाहित धारा \(I\) के समानुपाती होता है (\(V = IR\))।`
   },
 
   // ========== CLASS 12TH · CBSE ENGLISH MEDIUM ==========
@@ -269,7 +273,8 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-systems',
     image: 'assets/cover-systems.svg',
-    summary: 'Crisp step-by-step derivations for Electrostatics, Magnetism, Ray/Wave Optics, and Semiconductors.',
+    summary: 'Step-by-step LaTeX derivations for Electrostatics, Magnetism, Ray/Wave Optics, and Semiconductors.',
+    formulaChip: String.raw`\(\oint \vec{E}\cdot d\vec{A} = \frac{q_{\text{in}}}{\varepsilon_0}\)`,
     toc: [
       '01. Gauss Law & Electric Field Proofs',
       '02. Capacitance & Drift Velocity',
@@ -278,13 +283,13 @@ const EBOOKS = [
       '05. Lens Maker & YDSE Fringe Width',
       '06. Bohr Model & Logic Gates'
     ],
-    excerptTitle: 'Chapter 1 — Gauss Law in 4 repeatable steps',
+    excerptTitle: 'Chapter 1 — Gauss Law in 4 Repeatable Steps',
     excerpt: [
-      'Draw a symmetric Gaussian surface matching the charge distribution, state the angle between E and dA, pull constant E out of the integral, and equate to q_in / ε₀.'
+      String.raw`Choose a symmetric Gaussian surface matching the charge distribution, evaluate \(\vec{E}\cdot d\vec{A}\), pull constant \(E\) out of the integral, and equate to \(q_{\text{in}}/\varepsilon_0\).`
     ],
-    callout: 'Φ = ∮ E·dA = q_in/ε₀   |   Wire: E = λ/(2πε₀r)   |   Sheet: E = σ/(2ε₀)',
+    callout: String.raw`\[\Phi = \oint \vec{E}\cdot d\vec{A} = \frac{q_{\text{in}}}{\varepsilon_0}, \quad E_{\text{wire}} = \frac{\lambda}{2\pi\varepsilon_0 r}, \quad E_{\text{sheet}} = \frac{\sigma}{2\varepsilon_0}\]`,
     drillQ: 'What is the electric field inside a hollow uniformly charged spherical shell?',
-    drillA: 'Zero! Any Gaussian sphere inside encloses q_in = 0.'
+    drillA: String.raw`Zero! Any Gaussian sphere inside encloses \(q_{\text{in}} = 0\).`
   },
   {
     id: '12th-cbse-chemistry',
@@ -308,21 +313,22 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-chemistry cover-tint-navy',
     image: 'assets/cover-chemistry.jpg',
-    summary: 'Connect every Organic chapter into visual roadmaps so board conversions and Tollens/Iodoform tests stick fast.',
+    summary: 'Visual roadmaps for board conversions, Nernst numericals, and Tollens / Fehling / Iodoform distinction tests.',
+    formulaChip: String.raw`\(E = E^\circ - \frac{0.0591}{n}\log Q\)`,
     toc: [
       '01. Haloalkanes: SN1 vs SN2 Matrix',
       '02. Alcohols, Phenols & Reimer-Tiemann',
       '03. Aldehydes, Ketones & Aldol Map',
       '04. Amines & Diazonium Conversions',
       '05. Top 20 Distinguishing Tests',
-      '06. Biomolecules Quick Tables'
+      '06. Electrochemistry & Kinetics Formulas'
     ],
-    excerptTitle: 'Aldehydes vs Ketones — Distinguishing tests',
+    excerptTitle: 'Nernst Equation & Aldehyde Distinction Tests',
     excerpt: [
       'Both Tollens’ and Fehling’s reagents are mild oxidizers: aldehydes give positive tests (silver mirror / red ppt), while ketones do not.'
     ],
-    callout: 'Tollens’: Aldehydes + | Ketones −   •   Iodoform: CH₃CO– / CH₃CH(OH)–',
-    drillQ: 'Which named reaction occurs with aldehydes lacking an α-hydrogen in conc. NaOH?',
+    callout: String.raw`\[E_{\text{cell}} = E^\circ_{\text{cell}} - \frac{0.0591}{n}\log_{10} Q \quad (\text{at } 298\,\text{K})\]`,
+    drillQ: String.raw`Which named reaction occurs with aldehydes lacking an \(\alpha\)-hydrogen in conc. \(\text{NaOH}\)?`,
     drillA: 'Cannizzaro reaction (self-oxidation and reduction).'
   },
   {
@@ -348,6 +354,7 @@ const EBOOKS = [
     coverClass: 'cover-quant',
     image: 'assets/cover-quant.jpg',
     summary: 'Deep walkthrough of Integration, Differential Equations, 3D Lines, Bayes Theorem, and 8 years of solved board papers.',
+    formulaChip: String.raw`\(\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx\)`,
     toc: [
       '01. Matrices & Determinants Systems',
       '02. Continuity & Application of Derivatives',
@@ -356,13 +363,13 @@ const EBOOKS = [
       '05. Vectors & 3D Shortest Distance',
       '06. Bayes Theorem + 8-Yr PYQs'
     ],
-    excerptTitle: 'The King Property for definite integrals',
+    excerptTitle: 'The King Property for Definite Integrals',
     excerpt: [
-      'Replace x with (a + b − x) on trigonometric fractions from 0 to π/2. Adding I + I frequently collapses the integrand to 1.'
+      String.raw`Replace \(x\) with \((a + b - x)\) on trigonometric fractions from \(0\) to \(\pi/2\). Adding \(I + I\) frequently collapses the integrand to \(1\).`
     ],
-    callout: '∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx',
-    drillQ: 'What is ∫₀^(π/2) [ sin x / (sin x + cos x) ] dx?',
-    drillA: 'π/4! Adding the transformed integral gives 2I = π/2.'
+    callout: String.raw`\[\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx, \qquad \int_0^{\pi/2}\frac{\sin x}{\sin x + \cos x}\,dx = \frac{\pi}{4}\]`,
+    drillQ: String.raw`Evaluate \(\displaystyle \int_0^{\pi/2} \frac{\sin x}{\sin x + \cos x}\,dx\).`,
+    drillA: String.raw`\(\dfrac{\pi}{4}\)! Adding the original and transformed integrals gives \(2I = \dfrac{\pi}{2}\).`
   },
 
   // ========== CLASS 12TH · MP BOARD HINDI MEDIUM ==========
@@ -388,7 +395,8 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-systems cover-tint-amber',
     image: 'assets/cover-systems.svg',
-    summary: 'स्थिरवैद्युतिकी, चुंबकत्व, प्रकाशिकी व अर्धचालक के सभी बोर्ड डेरिवेशन स्पष्ट चित्रों के साथ।',
+    summary: 'स्थिरवैद्युतिकी, चुंबकत्व, प्रकाशिकी व अर्धचालक के सभी बोर्ड डेरिवेशन स्पष्ट चित्रों और LaTeX सूत्रों के साथ।',
+    formulaChip: String.raw`\(\frac{1}{f} = (n - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\)`,
     toc: [
       '01. गॉस प्रमेय एवं विद्युत क्षेत्र व्यंजक',
       '02. संधारित्र व अनुगमन वेग',
@@ -397,13 +405,13 @@ const EBOOKS = [
       '05. लेंस निर्माता सूत्र व व्यतिकरण',
       '06. लॉजिक गेट व बोर मॉडल'
     ],
-    excerptTitle: 'गॉस का नियम — 4 आसान चरण',
+    excerptTitle: 'गॉस प्रमेय एवं लेंस निर्माता सूत्र',
     excerpt: [
-      'आवेश के सममित गाउसीय पृष्ठ का चुनाव करें, E और dA के बीच का कोण लिखें, और कुल फ्लक्स को q/ε₀ के बराबर रखें।'
+      String.raw`आवेश के सममित गाउसीय पृष्ठ का चुनाव करें, \(\vec{E}\) और \(d\vec{A}\) के बीच का कोण लिखें, और कुल फ्लक्स को \(q/\varepsilon_0\) के बराबर रखें।`
     ],
-    callout: 'Φ = ∮ E·dA = q / ε₀   |   अनंत तार: E = λ / (2πε₀r)',
+    callout: String.raw`\[\Phi = \oint \vec{E}\cdot d\vec{A} = \frac{q}{\varepsilon_0}, \qquad \frac{1}{f} = (n-1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\]`,
     drillQ: 'खोखले आवेशित गोलीय कोश के अंदर विद्युत क्षेत्र कितना होता है?',
-    drillA: 'शून्य (0), क्योंकि अंदर परिबद्ध आवेश शून्य है।'
+    drillA: String.raw`शून्य (\(0\)), क्योंकि अंदर परिबद्ध आवेश \(q_{\text{in}} = 0\) है।`
   },
   {
     id: '12th-mp-chemistry',
@@ -428,20 +436,21 @@ const EBOOKS = [
     coverClass: 'cover-chemistry',
     image: 'assets/cover-chemistry.jpg',
     summary: 'सभी नाम अभिक्रियाएँ (ऐल्डॉल, कैनिज़ारो, राइमर-टीमन) और रासायनिक परिवर्तन एक ही चार्ट में।',
+    formulaChip: String.raw`\(k = A e^{-E_a / (RT)}\)`,
     toc: [
       '01. हैलोऐल्केन: SN1 व SN2 अंतर',
       '02. ऐल्कोहॉल, फ़ीनॉल व राइमर-टीमन',
       '03. ऐल्डिहाइड, कीटोन व ऐल्डॉल संघनन',
       '04. ऐमीन व डाईऐज़ोनियम रूपांतरण',
       '05. प्रमुख 20 पहचान परीक्षण',
-      '06. जैव-अणु त्वरित सारणी'
+      '06. रासायनिक बलगतिकी व आरहीनियस'
     ],
-    excerptTitle: 'ऐल्डिहाइड व कीटोन में अंतर — टॉलन परीक्षण',
+    excerptTitle: 'आरहीनियस समीकरण व टॉलन परीक्षण',
     excerpt: [
       'टॉलन अभिकर्मक के साथ गर्म करने पर ऐल्डिहाइड रजत दर्पण देता है, जबकि कीटोन कोई अभिक्रिया नहीं करता।'
     ],
-    callout: 'टॉलन परीक्षण: ऐल्डिहाइड (+)  |  कीटोन (−)',
-    drillQ: 'अल्फ़ा-हाइड्रोजन रहित ऐल्डिहाइड सांद्र NaOH के साथ कौन सी अभिक्रिया देते हैं?',
+    callout: String.raw`\[k = A e^{-E_a/(RT)}, \qquad \ln\frac{k_2}{k_1} = \frac{E_a}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right)\]`,
+    drillQ: String.raw`\(\alpha\)-हाइड्रोजन रहित ऐल्डिहाइड सांद्र \(\text{NaOH}\) के साथ कौन सी अभिक्रिया देते हैं?`,
     drillA: 'कैनिज़ारो अभिक्रिया।'
   },
   {
@@ -467,6 +476,7 @@ const EBOOKS = [
     coverClass: 'cover-quant cover-tint-emerald',
     image: 'assets/cover-quant.jpg',
     summary: 'MP बोर्ड 2027 हेतु समाकलन, अवकल समीकरण, प्रायिकता और दीर्घ उत्तरीय प्रश्नों का संपूर्ण हल पैक।',
+    formulaChip: String.raw`\(P(E_i|A) = \frac{P(E_i)P(A|E_i)}{\sum P(E_j)P(A|E_j)}\)`,
     toc: [
       '01. आव्यूह एवं सारणिक विधियाँ',
       '02. सांतत्य व अवकलज के अनुप्रयोग',
@@ -475,167 +485,373 @@ const EBOOKS = [
       '05. सदिश एवं त्रिविमीय ज्यामिति',
       '06. बेज़ प्रमेय + 8 वर्ष के PYQ'
     ],
-    excerptTitle: 'निश्चित समाकलन का सबसे उपयोगी गुणधर्म (King Property)',
+    excerptTitle: 'निश्चित समाकलन का सबसे उपयोगी गुणधर्म',
     excerpt: [
-      '0 से π/2 तक के त्रिकोणमितीय समाकलनों में x को (π/2 − x) से बदलने पर दोनों समीकरण जोड़ने से प्रश्न बहुत सरल हो जाता है।'
+      String.raw`\(0\) से \(\pi/2\) तक के त्रिकोणमितीय समाकलनों में \(x\) को \((\pi/2 - x)\) से बदलने पर प्रश्न बहुत सरल हो जाता है।`
     ],
-    callout: '∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx',
-    drillQ: '∫₀^(π/2) [ sin x / (sin x + cos x) ] dx का मान क्या होगा?',
-    drillA: 'π/4।'
+    callout: String.raw`\[\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx\]`,
+    drillQ: String.raw`\(\displaystyle \int_0^{\pi/2}\frac{\sin x}{\sin x + \cos x}\,dx\) का मान क्या होगा?`,
+    drillA: String.raw`\(\dfrac{\pi}{4}\)।`
   },
 
-  // ========== JEE MAIN ==========
+  // ========== JEE MAIN · ENGLISH MEDIUM PCM (3 BOOKS) ==========
   {
-    id: 'jee-formula-book',
+    id: 'jee-en-physics',
     track: 'jee',
-    board: 'JEE Main',
-    boardLabel: 'NTA JEE Main',
-    boardClass: 'medium-jee',
-    title: 'JEE Main High-Weightage Formula Book',
-    coverTitle: 'JEE Main Formula Book',
-    subtitle: 'Physics, Chemistry & Maths rapid-recall handbook.',
-    author: 'NTA 2027 Pattern',
-    category: 'JEE Main',
-    tier: 'Quick Revision',
-    badge: '₹100',
-    pages: 110,
+    board: 'English Medium',
+    boardLabel: 'JEE · English Medium',
+    boardClass: 'medium-cbse',
+    subject: 'Physics',
+    title: 'JEE Main Physics — English Medium',
+    coverTitle: 'JEE Main Physics',
+    subtitle: 'Mechanics, Electromagnetism, Optics & Modern Physics.',
+    author: 'English Medium · PCM Book 1',
+    category: 'JEE Main · English',
+    tier: 'PCM Book 1 of 3',
+    badge: 'Physics',
+    pages: 210,
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
-    reviews: 1580,
-    priceINR: 100,
-    wasINR: 199,
-    rawCover: false,
-    coverClass: 'cover-algorithms',
-    image: 'assets/cover-algorithms.jpg',
-    summary: 'Zero-fluff pocket reference covering the highest-weightage PCM chapters for fast mock-test revision.',
-    toc: [
-      '01. Kinematics, NLM, Rotation & SHM',
-      '02. Current, Electrostatics & Modern Phy',
-      '03. Physical Chem Numericals Sheet',
-      '04. Coordination & Periodic Trends',
-      '05. Conics, Sequences & Calculus Rules',
-      '06. Exam-Day Error Checklist'
-    ],
-    excerptTitle: 'Modern Physics — 4 formulas for 16+ marks',
-    excerpt: [
-      'Keep Photoelectric stopping potential, de Broglie wavelength, Bohr scaling, and hc ≈ 1240 eV·nm on instant recall to solve Modern Physics numericals in seconds.'
-    ],
-    callout: 'E_n = −13.6(Z²/n²) eV   |   λ ≈ 1240/E(eV) nm',
-    drillQ: 'If an electron’s kinetic energy quadruples, how does its de Broglie wavelength change?',
-    drillA: 'It halves (since λ ∝ 1/√K).'
-  },
-  {
-    id: 'jee-physics-guide',
-    track: 'jee',
-    board: 'JEE Main',
-    boardLabel: 'NTA JEE Main',
-    boardClass: 'medium-jee',
-    title: 'JEE Main Mechanics & Modern Physics',
-    coverTitle: 'JEE Physics Guide',
-    subtitle: 'Free-body intuition, graph reading & trap-free tricks.',
-    author: 'NTA 2027 Pattern',
-    category: 'JEE Main',
-    tier: 'Concept Guide',
-    badge: 'Popular',
-    pages: 224,
-    formats: ['PDF', 'EPUB'],
-    rating: 4.9,
-    reviews: 912,
+    reviews: 1120,
     priceINR: 199,
-    wasINR: 349,
+    wasINR: 299,
     rawCover: false,
-    coverClass: 'cover-systems cover-tint-slate',
+    coverClass: 'cover-systems',
     image: 'assets/cover-systems.svg',
-    summary: 'Master constraint equations, work-energy shortcuts, pure rolling, and modern physics numericals calmly.',
+    summary: 'Free-body intuition, work-energy shortcuts, pure rolling, electrostatics, and Modern Physics numericals + sorted PYQs.',
+    formulaChip: String.raw`\(E_n = -13.6\frac{Z^2}{n^2}\,\text{eV}, \quad \lambda = \frac{h}{\sqrt{2mK}}\)`,
     toc: [
-      '01. Projectile & Relative Motion Tricks',
-      '02. Pulley Constraints via Virtual Work',
-      '03. Work-Energy & Collisions',
-      '04. Moment of Inertia & Pure Rolling',
-      '05. Electrostatics Potential Graphs',
-      '06. Semiconductors & Logic Drills'
+      '01. Kinematics, Projectile & Relative Motion',
+      '02. NLM, Work-Energy & Pulley Constraints',
+      '03. Rotational Dynamics & Pure Rolling',
+      '04. Electrostatics, Capacitors & Current',
+      '05. Magnetism, EMI & AC Circuits',
+      '06. Optics, Modern Physics & Semiconductors'
     ],
-    excerptTitle: 'When Work-Energy beats Newton’s laws',
+    excerptTitle: 'Modern Physics & Pure Rolling High-Yield Recall',
     excerpt: [
-      'Whenever a question gives initial & final heights or spring compression on a curved track, write K_i + U_i + W_other = K_f + U_f once and solve straight for v.'
+      String.raw`Whenever initial/final heights or spring compression appear on a curved track, apply \(K_i + U_i + W_{\text{other}} = K_f + U_f\) once instead of integrating forces.`
     ],
-    callout: 'Pure rolling: v_cm = ωR   |   K_total = ½mv²(1 + k²/R²)',
-    drillQ: 'A solid sphere and ring roll down the same incline from rest. Which reaches first?',
-    drillA: 'The solid sphere (smaller k²/R² = 2/5 vs 1).'
+    callout: String.raw`\[K_{\text{total}} = \frac{1}{2}mv_{\text{cm}}^2\!\left(1 + \frac{k^2}{R^2}\right), \qquad \lambda = \frac{h}{\sqrt{2mK}}\]`,
+    drillQ: 'A solid sphere and a ring roll down the same incline from rest without slipping. Which reaches the bottom first?',
+    drillA: String.raw`The solid sphere, because \(\dfrac{k^2}{R^2} = \dfrac{2}{5} < 1\).`
   },
   {
-    id: 'jee-pcm-mastery',
+    id: 'jee-en-chemistry',
     track: 'jee',
-    board: 'JEE Main',
-    boardLabel: 'NTA JEE Main',
-    boardClass: 'medium-jee',
-    title: 'JEE Main Complete PCM + 10-Yr PYQs',
-    coverTitle: 'JEE Main PCM + PYQs',
-    subtitle: 'Full Physics, Chem & Maths guide with sorted PYQ bank.',
-    author: 'NTA 2027 Pattern',
-    category: 'JEE Main',
-    tier: 'Complete + PYQs',
-    badge: 'Bestseller',
-    pages: 360,
+    board: 'English Medium',
+    boardLabel: 'JEE · English Medium',
+    boardClass: 'medium-cbse',
+    subject: 'Chemistry',
+    title: 'JEE Main Chemistry — English Medium',
+    coverTitle: 'JEE Main Chemistry',
+    subtitle: 'Physical numericals, Inorganic trends & Organic maps.',
+    author: 'English Medium · PCM Book 2',
+    category: 'JEE Main · English',
+    tier: 'PCM Book 2 of 3',
+    badge: 'Chemistry',
+    pages: 204,
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
-    reviews: 1742,
-    priceINR: 300,
-    wasINR: 499,
+    reviews: 1045,
+    priceINR: 199,
+    wasINR: 299,
+    rawCover: false,
+    coverClass: 'cover-chemistry cover-tint-navy',
+    image: 'assets/cover-chemistry.jpg',
+    summary: 'Rapid physical chemistry sheets, coordination crystal-field trends, and complete organic mechanism roadmaps.',
+    formulaChip: String.raw`\(\Delta G^\circ = -RT\ln K_{\text{eq}}\)`,
+    toc: [
+      '01. Mole Concept, Thermodynamics & Equilibrium',
+      '02. Electrochemistry & Chemical Kinetics',
+      '03. Chemical Bonding & Periodic Exceptions',
+      '04. Coordination Compounds (VBT / CFT)',
+      '05. GOC, Isomerism & Reaction Mechanisms',
+      '06. Biomolecules & Practical Organic Tests'
+    ],
+    excerptTitle: 'Thermodynamics & Equilibrium Connection',
+    excerpt: [
+      String.raw`At equilibrium \(\Delta G = 0\), giving a direct bridge between standard cell potential \(E^\circ\) and the equilibrium constant \(K_{\text{eq}}\).`
+    ],
+    callout: String.raw`\[\Delta G^\circ = -nFE^\circ = -RT\ln K_{\text{eq}}, \qquad k = A e^{-E_a/(RT)}\]`,
+    drillQ: String.raw`What is the bond order of \(\text{O}_2^+\) using Molecular Orbital Theory?`,
+    drillA: String.raw`\(2.5\)! Removing one antibonding electron increases bond order from \(2.0\) to \(2.5\).`
+  },
+  {
+    id: 'jee-en-maths',
+    track: 'jee',
+    board: 'English Medium',
+    boardLabel: 'JEE · English Medium',
+    boardClass: 'medium-cbse',
+    subject: 'Mathematics',
+    title: 'JEE Main Mathematics — English Medium',
+    coverTitle: 'JEE Main Mathematics',
+    subtitle: 'Calculus, Algebra, Coordinate & Vectors 3D + PYQs.',
+    author: 'English Medium · PCM Book 3',
+    category: 'JEE Main · English',
+    tier: 'PCM Book 3 of 3',
+    badge: 'Maths',
+    pages: 228,
+    formats: ['PDF', 'EPUB'],
+    rating: 4.9,
+    reviews: 1298,
+    priceINR: 199,
+    wasINR: 299,
     rawCover: false,
     coverClass: 'cover-calculus',
     image: 'assets/cover-calculus.jpg',
-    summary: 'Flagship Session 1 & 2 companion combining visual theory, elimination tactics, and 10 years of topic-wise PYQs.',
+    summary: 'High-scoring JEE Main Maths techniques, standard limits, conic tangents, vectors/3D shortcuts, and sorted PYQs.',
+    formulaChip: String.raw`\(\lim_{x\to 0}\frac{\sin x}{x} = 1, \quad \vec{a}\cdot(\vec{b}\times\vec{c})\)`,
     toc: [
-      '01. Physics High-Yield Theory + PYQs',
-      '02. Physical & Inorganic Rapid Drills',
-      '03. Organic Mechanism Cheat Tree',
-      '04. Maths Coordinate, Algebra & Calc',
-      '05. Numerical-Value Accuracy Tactics',
-      '06. 10-Year Topic-Wise Solved PYQs'
+      '01. Sequences, Quadratics & Binomial Theorem',
+      '02. Matrices, Determinants & Cramer Shortcuts',
+      '03. Limits, Continuity & L’Hôpital Tricks',
+      '04. Definite Integration & Area Under Curves',
+      '05. Straight Lines, Circles & Conic Sections',
+      '06. Vectors, 3D Geometry & Statistics'
     ],
-    excerptTitle: 'The 2-Round Attempt Strategy for 99+ Percentile',
+    excerptTitle: 'Shortest Distance Between Skew Lines in 3D',
     excerpt: [
-      'Round 1 sweeps fast Chemistry and direct Physics formulas in ~85 minutes, locking safe marks early. Round 2 calmly tackles multi-step numericals.'
+      String.raw`Write both lines in vector form \(\vec{r} = \vec{a}_i + \lambda \vec{b}_i\). Project \((\vec{a}_2 - \vec{a}_1)\) onto the common normal \(\vec{b}_1 \times \vec{b}_2\).`
     ],
-    callout: 'Round 1: Chemistry + Direct Phy/Maths  →  Round 2: Multi-step numericals',
-    drillQ: 'If n(A) = 15 and n(B) = 20, what is the maximum value of n(A ∪ B)?',
-    drillA: '35 (when A and B are disjoint).'
+    callout: String.raw`\[d = \left|\frac{(\vec{a}_2 - \vec{a}_1)\cdot(\vec{b}_1 \times \vec{b}_2)}{|\vec{b}_1 \times \vec{b}_2|}\right|\]`,
+    drillQ: String.raw`What is the maximum value of \(n(A \cup B)\) if \(n(A) = 15\) and \(n(B) = 20\)?`,
+    drillA: String.raw`\(35\) (when \(A\) and \(B\) are disjoint, so \(n(A\cap B)=0\)).`
+  },
+
+  // ========== JEE MAIN · HINDI MEDIUM (HINGLISH — NOT PURE HINDI) PCM (3 BOOKS) ==========
+  {
+    id: 'jee-hi-physics',
+    track: 'jee',
+    board: 'Hindi + English (Hinglish)',
+    boardLabel: 'हिन्दी + English (Hinglish)',
+    boardClass: 'medium-hinglish',
+    subject: 'Physics',
+    title: 'JEE Main Physics — Hindi + English (Hinglish)',
+    coverTitle: 'JEE Physics (Hinglish)',
+    subtitle: 'Easy Hindi explanation + exact English Physics terms.',
+    author: 'Hindi Medium · PCM Book 1',
+    category: 'JEE Main · Hinglish',
+    tier: 'PCM Book 1 of 3',
+    badge: 'Hinglish',
+    pages: 214,
+    formats: ['PDF', 'EPUB'],
+    rating: 4.9,
+    reviews: 892,
+    priceINR: 199,
+    wasINR: 299,
+    rawCover: false,
+    coverClass: 'cover-algorithms cover-tint-amber',
+    image: 'assets/cover-algorithms.jpg',
+    summary: 'Pure difficult Hindi नहीं — easy Hindi explanation के साथ exact English technical terms (Force, Torque, Flux, Wave) और LaTeX formulas।',
+    formulaChip: String.raw`\(\vec{F} = \frac{d\vec{p}}{dt}, \quad \vec{\tau} = \vec{r} \times \vec{F}\)`,
+    toc: [
+      '01. Kinematics, Projectile & Relative Velocity',
+      '02. Newton’s Laws, Friction & Work-Energy',
+      '03. Centre of Mass, Torque & Pure Rolling',
+      '04. Electrostatics, Gauss Law & Current',
+      '05. Magnetism, EMI & AC Resonance',
+      '06. Ray/Wave Optics & Modern Physics'
+    ],
+    excerptTitle: 'Work-Energy Theorem कब Newton’s Laws से तेज़ है',
+    excerpt: [
+      'जब भी question में curved path पर initial और final height या spring compression दिया हो, Force integration छोड़ो और सीधे Work-Energy equation लिखो।'
+    ],
+    callout: String.raw`\[K_i + U_i + W_{\text{non-cons}} = K_f + U_f, \qquad \vec{E} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r^2}\hat{r}\]`,
+    drillQ: String.raw`अगर electron की Kinetic Energy \(K\) को 4 गुना कर दें, तो de Broglie wavelength \(\lambda\) कितनी होगी?`,
+    drillA: String.raw`आधी (\(\lambda/2\)) हो जाएगी, क्योंकि \(\lambda = \dfrac{h}{\sqrt{2mK}} \propto \dfrac{1}{\sqrt{K}}\).`
+  },
+  {
+    id: 'jee-hi-chemistry',
+    track: 'jee',
+    board: 'Hindi + English (Hinglish)',
+    boardLabel: 'हिन्दी + English (Hinglish)',
+    boardClass: 'medium-hinglish',
+    subject: 'Chemistry',
+    title: 'JEE Main Chemistry — Hindi + English (Hinglish)',
+    coverTitle: 'JEE Chemistry (Hinglish)',
+    subtitle: 'Physical numericals & Organic mechanisms easy Hindi में।',
+    author: 'Hindi Medium · PCM Book 2',
+    category: 'JEE Main · Hinglish',
+    tier: 'PCM Book 2 of 3',
+    badge: 'Hinglish',
+    pages: 208,
+    formats: ['PDF', 'EPUB'],
+    rating: 4.9,
+    reviews: 814,
+    priceINR: 199,
+    wasINR: 299,
+    rawCover: false,
+    coverClass: 'cover-chemistry',
+    image: 'assets/cover-chemistry.jpg',
+    summary: 'Physical, Inorganic और Organic — English reaction names (Aldol, SN1/SN2, CFT) के साथ सरल Hindi में concept clarity और numericals।',
+    formulaChip: String.raw`\(pH = pK_a + \log\frac{[\text{Salt}]}{[\text{Acid}]}\)`,
+    toc: [
+      '01. Mole Concept, Thermodynamics & Equilibrium',
+      '02. Ionic Equilibrium & Buffer (Henderson)',
+      '03. Chemical Kinetics & Electrochemistry',
+      '04. Chemical Bonding & Coordination (CFT)',
+      '05. GOC, Inductive/Resonance & Mechanisms',
+      '06. Named Reactions & Biomolecules'
+    ],
+    excerptTitle: 'Buffer pH और Rate Constant की आसान ट्रिक',
+    excerpt: [
+      'Acidic buffer questions में सीधे Henderson equation लगाओ — tough शुद्ध हिन्दी शब्दों के बिना exact exam terminology के साथ fast solve।'
+    ],
+    callout: String.raw`\[\text{pH} = \text{p}K_a + \log_{10}\!\left(\frac{[\text{Salt}]}{[\text{Acid}]}\right), \qquad t_{1/2} = \frac{0.693}{k}\]`,
+    drillQ: 'First-order reaction की half-life (t₁/₂) क्या initial concentration पर depend करती है?',
+    drillA: String.raw`नहीं! \(t_{1/2} = \dfrac{0.693}{k}\) सिर्फ rate constant \(k\) पर depend करती है।`
+  },
+  {
+    id: 'jee-hi-maths',
+    track: 'jee',
+    board: 'Hindi + English (Hinglish)',
+    boardLabel: 'हिन्दी + English (Hinglish)',
+    boardClass: 'medium-hinglish',
+    subject: 'Mathematics',
+    title: 'JEE Main Mathematics — Hindi + English (Hinglish)',
+    coverTitle: 'JEE Maths (Hinglish)',
+    subtitle: 'Calculus, Coordinate & Algebra — easy Hinglish tricks।',
+    author: 'Hindi Medium · PCM Book 3',
+    category: 'JEE Main · Hinglish',
+    tier: 'PCM Book 3 of 3',
+    badge: 'Hinglish',
+    pages: 232,
+    formats: ['PDF', 'EPUB'],
+    rating: 4.9,
+    reviews: 940,
+    priceINR: 199,
+    wasINR: 299,
+    rawCover: false,
+    coverClass: 'cover-quant cover-tint-emerald',
+    image: 'assets/cover-quant.jpg',
+    summary: 'Differentiation, Integration, Conics, Matrices व Vectors/3D — English math terms और आसान Hindi step explanations + LaTeX equations।',
+    formulaChip: String.raw`\(\int u\,dv = uv - \int v\,du\)`,
+    toc: [
+      '01. Quadratic, Sequence & Binomial Shortcuts',
+      '02. Matrices, Determinants & System Solutions',
+      '03. Limits, Continuity & Derivatives (AOD)',
+      '04. Indefinite / Definite Integration (King Rule)',
+      '05. Straight Line, Circle, Parabola & Ellipse',
+      '06. Vectors, 3D Lines & Probability'
+    ],
+    excerptTitle: 'Definite Integration — King Property कब लगाएँ',
+    excerpt: [
+      String.raw`जब भी integral में \(x\) के साथ \(\sin/\cos/\tan\) दिखे, पहले \(x \to (a+b-x)\) check करो — ज़्यादातर JEE Main questions 2 lines में simplify हो जाते हैं।`
+    ],
+    callout: String.raw`\[\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx, \qquad \frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx}\]`,
+    drillQ: String.raw`Matrix \(A\) का order \(3\times 3\) हो और \(|A| = 5\), तो \(|\text{adj}(A)|\) कितना होगा?`,
+    drillA: String.raw`\(25\)! क्योंकि \(n\times n\) matrix के लिए \(|\text{adj}(A)| = |A|^{n-1} = 5^2 = 25\).`
   }
 ];
 
-const BUNDLE = {
-  id: 'bundle-all-mastery',
-  title: 'All 3 Complete Mastery Packs (10th + 12th + JEE)',
-  subtitle: 'All three ₹300 Complete + PYQ editions together',
-  category: 'Combo Pack · 3 Ebooks',
-  priceINR: 599,
-  wasINR: 900,
-  image: 'assets/cover-10th-cbse-maths.jpg',
-  isBundle: true
-};
+const BUNDLES = [
+  {
+    id: 'bundle-jee-english',
+    title: 'JEE Main PCM Bundle — English Medium (3 Books)',
+    subtitle: 'Physics + Chemistry + Mathematics (Full English Edition)',
+    category: 'JEE Main Bundle · 3 PCM Books',
+    priceINR: 499,
+    wasINR: 597,
+    image: 'assets/cover-calculus.jpg',
+    isBundle: true,
+    included: [
+      'JEE Main Physics — English Medium (210 pages)',
+      'JEE Main Chemistry — English Medium (204 pages)',
+      'JEE Main Mathematics — English Medium (228 pages)'
+    ]
+  },
+  {
+    id: 'bundle-jee-hinglish',
+    title: 'JEE Main PCM Bundle — Hindi Medium / Hinglish (3 Books)',
+    subtitle: 'Physics + Chemistry + Mathematics (Easy Hindi + English Terms)',
+    category: 'JEE Main Bundle · 3 PCM Books',
+    priceINR: 499,
+    wasINR: 597,
+    image: 'assets/cover-algorithms.jpg',
+    isBundle: true,
+    included: [
+      'JEE Main Physics — Hinglish (214 pages)',
+      'JEE Main Chemistry — Hinglish (208 pages)',
+      'JEE Main Mathematics — Hinglish (232 pages)'
+    ]
+  },
+  {
+    id: 'bundle-all-mastery',
+    title: 'All-Track Combo (10th + 12th + JEE PCM English)',
+    subtitle: '10th CBSE Mastery (₹300) + 12th CBSE Maths (₹300) + JEE PCM Bundle (₹499)',
+    category: 'All-Track Combo · 5 Ebooks',
+    priceINR: 799,
+    wasINR: 1099,
+    image: 'assets/cover-10th-cbse-maths.jpg',
+    isBundle: true,
+    included: [
+      'Class 10 All-Subject Board Mastery (₹300)',
+      'Class 12 Maths Mastery + 8-Yr PYQs (₹300)',
+      'JEE Main PCM Bundle — 3 English Books (₹499)'
+    ]
+  }
+];
+
+const CATALOG_MAP = new Map([
+  ...EBOOKS.map(b => [b.id, b]),
+  ...BUNDLES.map(b => [b.id, b])
+]);
+
+const STORAGE_KEY = 'lct_store_state_v2';
+
+function loadPersistedState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return { cartIds: [], promoCode: null };
+    const parsed = JSON.parse(raw);
+    const cartIds = Array.isArray(parsed.cartIds)
+      ? parsed.cartIds.filter(id => CATALOG_MAP.has(id))
+      : [];
+    const promoCode = parsed.promoCode === 'CRACK20' ? 'CRACK20' : null;
+    return { cartIds, promoCode };
+  } catch {
+    return { cartIds: [], promoCode: null };
+  }
+}
+
+function savePersistedState() {
+  try {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        cartIds: state.cart.map(item => item.id),
+        promoCode: state.promoCode
+      })
+    );
+  } catch {
+    // Ignore storage quota or private-mode restrictions
+  }
+}
+
+const persisted = loadPersistedState();
 
 const state = {
   filters: {
     class10: 'All',
-    class12: 'All'
+    class12: 'All',
+    jee: 'All'
   },
-  cart: [],
-  promoCode: null,
+  cart: persisted.cartIds.map(id => CATALOG_MAP.get(id)).filter(Boolean),
+  promoCode: persisted.promoCode,
   drawerView: 'cart',
   lastOrder: null
 };
 
 const formatPrice = inr => `₹${Math.round(inr).toLocaleString('en-IN')}`;
-const getItemPrice = item => item.priceINR;
-const formatAmount = amount => `₹${Math.round(amount).toLocaleString('en-IN')}`;
 const escapeHtml = str =>
-  String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
 
 const cartCountEl = document.getElementById('cartCount');
-const bundlePriceEl = document.getElementById('bundlePrice');
-const bundleWasEl = document.getElementById('bundleWas');
-const addBundleBtn = document.getElementById('addBundleBtn');
 const previewModal = document.getElementById('previewModal');
 const previewContent = document.getElementById('previewContent');
 const closePreviewBtn = document.getElementById('closePreviewBtn');
@@ -647,13 +863,32 @@ const drawerSub = document.getElementById('drawerSub');
 const openCartBtn = document.getElementById('openCartBtn');
 const closeCartBtn = document.getElementById('closeCartBtn');
 const toastEl = document.getElementById('toast');
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const mobileNav = document.getElementById('mobileNav');
+
+function renderMath(root = document.body) {
+  if (!root || typeof window.renderMathInElement !== 'function') return;
+  try {
+    window.renderMathInElement(root, {
+      delimiters: [
+        { left: '\\[', right: '\\]', display: true },
+        { left: '\\(', right: '\\)', display: false }
+      ],
+      throwOnError: false,
+      strict: false
+    });
+  } catch {
+    // Graceful fallback if KaTeX hasn't finished initializing
+  }
+}
 
 let toastTimer;
 function showToast(msg) {
+  if (!toastEl) return;
   toastEl.textContent = msg;
   toastEl.hidden = false;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2400);
+  toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2500);
 }
 
 const isInCart = id => state.cart.some(item => item.id === id);
@@ -670,7 +905,7 @@ function renderBookCover(book, includeSubtitle = true) {
     <div class="cover-art ${book.coverClass}">
       <img src="${book.image}" alt="${escapeHtml(book.title)} cover art" loading="lazy" />
       <div class="cover-overlay">
-        ${book.badge ? `<span class="cover-badge">${book.badge}</span>` : ''}
+        ${book.badge ? `<span class="cover-badge">${escapeHtml(book.badge)}</span>` : ''}
         <span class="cover-kicker">${escapeHtml(book.boardLabel)}</span>
         <strong class="cover-title">${escapeHtml(book.coverTitle)}</strong>
         ${includeSubtitle ? `<span class="cover-subtitle">${escapeHtml(book.subtitle)}</span>` : ''}
@@ -707,8 +942,10 @@ function renderTrack(trackId) {
         <h3 class="book-title">${escapeHtml(book.title)}</h3>
         <p class="book-desc">${escapeHtml(book.summary)}</p>
 
+        ${book.formulaChip ? `<div class="book-formula-chip">${book.formulaChip}</div>` : ''}
+
         <div class="book-specs">
-          <span class="spec-chip">${book.tier}</span>
+          <span class="spec-chip">${escapeHtml(book.tier)}</span>
           <span class="spec-chip">${book.pages} pages</span>
           <span class="spec-chip">${book.formats.join(' + ')}</span>
         </div>
@@ -728,6 +965,8 @@ function renderTrack(trackId) {
       </article>
     `;
   }).join('');
+
+  renderMath(grid);
 }
 
 function renderAllTracks() {
@@ -736,7 +975,22 @@ function renderAllTracks() {
   renderTrack('jee');
 }
 
+function updateBundleButtons() {
+  document.querySelectorAll('[data-add-bundle]').forEach(btn => {
+    const bundleId = btn.dataset.addBundle;
+    const bundle = BUNDLES.find(b => b.id === bundleId);
+    if (!bundle) return;
+    const added = isInCart(bundle.id);
+    btn.textContent = added
+      ? 'Bundle in Bag ✓'
+      : btn.dataset.label || `Add Bundle · ${formatPrice(bundle.priceINR)}`;
+    btn.classList.toggle('btn-in-cart', added);
+    btn.classList.toggle('btn-accent', !added);
+  });
+}
+
 function addToCart(item) {
+  if (!item) return;
   if (isInCart(item.id)) {
     showToast('Already in your reading bag.');
     openCart();
@@ -744,28 +998,24 @@ function addToCart(item) {
   }
   state.cart.push(item);
   state.drawerView = 'cart';
+  savePersistedState();
   updateCartUI();
   renderAllTracks();
-  updateBundleButton();
+  updateBundleButtons();
   showToast(`Added “${item.title}”`);
 }
 
 function removeFromCart(id) {
   state.cart = state.cart.filter(item => item.id !== id);
+  savePersistedState();
   updateCartUI();
   renderAllTracks();
-  updateBundleButton();
-}
-
-function updateBundleButton() {
-  bundlePriceEl.textContent = formatPrice(BUNDLE.priceINR);
-  bundleWasEl.textContent = formatPrice(BUNDLE.wasINR);
-  addBundleBtn.textContent = isInCart(BUNDLE.id) ? 'Combo in Bag ✓' : 'Add Combo to Cart';
+  updateBundleButtons();
 }
 
 function openPreview(bookId) {
   const book = EBOOKS.find(b => b.id === bookId);
-  if (!book) return;
+  if (!book || !previewModal || !previewContent) return;
   const added = isInCart(book.id);
 
   previewContent.innerHTML = `
@@ -773,25 +1023,25 @@ function openPreview(bookId) {
       <div class="preview-cover-col">
         ${renderBookCover(book, false)}
         <div class="preview-specs-list">
-          <div><strong>Board:</strong> ${escapeHtml(book.boardLabel)}</div>
+          <div><strong>Edition:</strong> ${escapeHtml(book.boardLabel)}</div>
           <div><strong>Tier:</strong> ${escapeHtml(book.tier)} (${formatPrice(book.priceINR)})</div>
-          <div><strong>Length:</strong> ${book.pages} visual pages</div>
+          <div><strong>Length:</strong> ${book.pages} pages</div>
           <div><strong>Formats:</strong> ${book.formats.join(', ')}</div>
         </div>
       </div>
 
       <div class="preview-copy-col">
         <div class="preview-header">
-          <span class="section-kicker">Sample Chapter Preview</span>
+          <span class="section-kicker">Look Inside Preview</span>
           <h2 id="previewTitle">${escapeHtml(book.title)}</h2>
           <div class="preview-author">${escapeHtml(book.author)} &middot; ${escapeHtml(book.tier)}</div>
         </div>
 
         <div class="excerpt-paper">
-          <div class="excerpt-label">Look Inside Excerpt</div>
+          <div class="excerpt-label">Chapter Excerpt &amp; LaTeX Formula</div>
           <h3>${escapeHtml(book.excerptTitle)}</h3>
-          ${book.excerpt.map(p => `<p>${escapeHtml(p)}</p>`).join('')}
-          <div class="excerpt-callout">${escapeHtml(book.callout)}</div>
+          ${book.excerpt.map(p => `<p>${p}</p>`).join('')}
+          <div class="excerpt-callout">${book.callout}</div>
         </div>
 
         <div class="toc-box">
@@ -802,11 +1052,11 @@ function openPreview(bookId) {
         </div>
 
         <div class="drill-box">
-          <h4>Active-Recall Check</h4>
-          <p>${escapeHtml(book.drillQ)}</p>
+          <h4>Active-Recall Question</h4>
+          <p>${book.drillQ}</p>
           <button type="button" class="btn btn-outline btn-sm" id="revealAnswerBtn">Reveal Answer</button>
           <div class="drill-answer" id="drillAnswer" hidden>
-            <strong>Answer:</strong> ${escapeHtml(book.drillA)}
+            <strong>Answer:</strong> ${book.drillA}
           </div>
         </div>
 
@@ -827,6 +1077,7 @@ function openPreview(bookId) {
 
   previewModal.hidden = false;
   document.body.style.overflow = 'hidden';
+  renderMath(previewContent);
 
   const revealBtn = document.getElementById('revealAnswerBtn');
   const drillAnswer = document.getElementById('drillAnswer');
@@ -834,6 +1085,7 @@ function openPreview(bookId) {
     const isHidden = drillAnswer.hidden;
     drillAnswer.hidden = !isHidden;
     revealBtn.textContent = isHidden ? 'Hide Answer' : 'Reveal Answer';
+    if (isHidden) renderMath(drillAnswer);
   });
 
   document.getElementById('modalAddBtn').addEventListener('click', () => {
@@ -844,17 +1096,19 @@ function openPreview(bookId) {
 }
 
 function closePreview() {
+  if (!previewModal) return;
   previewModal.hidden = true;
-  if (cartDrawer.hidden) document.body.style.overflow = '';
+  if (!cartDrawer || cartDrawer.hidden) document.body.style.overflow = '';
 }
 
 function computeTotals() {
-  const subtotal = state.cart.reduce((sum, item) => sum + getItemPrice(item), 0);
+  const subtotal = state.cart.reduce((sum, item) => sum + item.priceINR, 0);
   const discount = state.promoCode === 'CRACK20' ? subtotal * 0.2 : 0;
   return { subtotal, discount, total: subtotal - discount };
 }
 
 function openCart() {
+  if (!cartDrawer || !cartBackdrop) return;
   cartDrawer.hidden = false;
   cartBackdrop.hidden = false;
   openCartBtn.setAttribute('aria-expanded', 'true');
@@ -863,68 +1117,91 @@ function openCart() {
 }
 
 function closeCart() {
+  if (!cartDrawer || !cartBackdrop) return;
   cartDrawer.hidden = true;
   cartBackdrop.hidden = true;
   openCartBtn.setAttribute('aria-expanded', 'false');
-  if (previewModal.hidden) document.body.style.overflow = '';
+  if (!previewModal || previewModal.hidden) document.body.style.overflow = '';
 }
 
-function downloadSampleStudyNote(itemTitle) {
-  const content = [
-    `LET'S CRACK THAT — DEMO SAMPLE STUDY SHEET`,
-    `Title: ${itemTitle}`,
-    `Storefront: https://letscrackthat.vercel.app`,
-    `------------------------------------------------`,
-    `Thank you for trying the demo checkout!`,
-    ``,
-    `Quick Study Checklist:`,
-    `1. Review key formulas & theorems before attempting numericals.`,
-    `2. Practice high-weightage PYQs with a timer.`,
-    `3. Maintain a short mistake log and revisit every 3 days.`,
-    ``,
-    `(Note: This file is a lightweight demo download.)`
-  ].join('\n');
+function downloadStudyPack(item) {
+  const lines = [
+    `LET'S CRACK THAT — STUDY PACK SUMMARY & FORMULA SHEET`,
+    `Title: ${item.title}`,
+    `Edition: ${item.category}`,
+    `Website: https://letscrackthat.vercel.app`,
+    `------------------------------------------------------`,
+    ``
+  ];
 
-  const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+  if (Array.isArray(item.included) && item.included.length) {
+    lines.push('Included Books in This Bundle:');
+    item.included.forEach((entry, idx) => lines.push(`  ${idx + 1}. ${entry}`));
+    lines.push('');
+  }
+
+  if (Array.isArray(item.toc) && item.toc.length) {
+    lines.push('Chapters Covered:');
+    item.toc.forEach(entry => lines.push(`  - ${entry}`));
+    lines.push('');
+  }
+
+  if (item.callout) {
+    lines.push('Core LaTeX Formula:');
+    lines.push(`  ${item.callout.replace(/\\\[|\\\]/g, '').trim()}`);
+    lines.push('');
+  }
+
+  lines.push('Exam Revision Checklist:');
+  lines.push('  1. Revise all key formulas & derivations before solving numericals.');
+  lines.push('  2. Practice topic-wise PYQs with a strict countdown timer.');
+  lines.push('  3. Track mistakes in a notebook and re-test every 3 days.');
+
+  const slug = item.id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase();
+  const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `lets-crack-that-demo-notes.txt`;
+  a.download = `lets-crack-that-${slug}.txt`;
   document.body.appendChild(a);
   a.click();
   a.remove();
   URL.revokeObjectURL(url);
-  showToast('Downloaded demo study sheet!');
+  showToast('Study pack sheet downloaded!');
 }
 
 function updateCartUI() {
+  if (!cartCountEl || !drawerBody || !drawerTitle || !drawerSub) return;
   cartCountEl.textContent = String(state.cart.length);
 
   if (state.drawerView === 'receipt' && state.lastOrder) {
-    drawerTitle.textContent = 'Order Complete';
-    drawerSub.textContent = 'Demo receipt — no payment charged';
+    drawerTitle.textContent = 'Order Confirmed';
+    drawerSub.textContent = 'Instant PDF & study-pack access ready';
     const order = state.lastOrder;
     drawerBody.innerHTML = `
       <div class="receipt-card">
         <div class="receipt-check" aria-hidden="true">✓</div>
-        <h3>You're all set, ${escapeHtml(order.name)}!</h3>
+        <h3>Thank you, ${escapeHtml(order.name)}!</h3>
         <div class="receipt-id">Order #${order.id} &middot; ${escapeHtml(order.email)}</div>
-        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0;">
-          Simulated total: <strong>${order.totalLabel}</strong>. Download sample demo notes below.
+        <p style="font-size:0.87rem;color:var(--ink-soft);margin:0;">
+          Order total: <strong>${order.totalLabel}</strong>. Your study-pack summaries and syllabus sheets are ready below.
         </p>
         <div class="receipt-downloads">
           ${order.items.map(item => `
             <div class="download-item">
               <span>${escapeHtml(item.title)}</span>
-              <button type="button" class="btn btn-outline btn-sm" data-download="${escapeHtml(item.title)}">Download</button>
+              <button type="button" class="btn btn-outline btn-sm" data-download="${escapeHtml(item.id)}">Download</button>
             </div>
           `).join('')}
         </div>
-        <button type="button" class="btn btn-primary full-width" id="continueBrowsingBtn">Back to Store</button>
+        <button type="button" class="btn btn-primary full-width" id="continueBrowsingBtn">Continue Browsing</button>
       </div>
     `;
     drawerBody.querySelectorAll('[data-download]').forEach(btn => {
-      btn.addEventListener('click', () => downloadSampleStudyNote(btn.dataset.download));
+      btn.addEventListener('click', () => {
+        const found = order.items.find(i => i.id === btn.dataset.download);
+        if (found) downloadStudyPack(found);
+      });
     });
     document.getElementById('continueBrowsingBtn').addEventListener('click', () => {
       state.drawerView = 'cart';
@@ -934,55 +1211,75 @@ function updateCartUI() {
   }
 
   if (state.drawerView === 'checkout') {
-    drawerTitle.textContent = 'Demo Checkout';
-    drawerSub.textContent = 'No payment required · Simulated order';
+    drawerTitle.textContent = 'Checkout';
+    drawerSub.textContent = 'Order confirmation & delivery details';
     const { subtotal, discount, total } = computeTotals();
     drawerBody.innerHTML = `
-      <div class="checkout-notice"><strong>Demo mode:</strong> Enter any name and email to simulate delivery and download sample notes.</div>
-      <form id="demoCheckoutForm">
-        <div class="form-field"><label for="buyerName">Full Name</label><input type="text" id="buyerName" placeholder="e.g. Aarav Sharma" required /></div>
-        <div class="form-field"><label for="buyerEmail">Email for Delivery</label><input type="email" id="buyerEmail" placeholder="you@example.com" required /></div>
+      <div class="checkout-notice">Enter your details below to confirm your order and access your study-pack downloads immediately.</div>
+      <form id="checkoutForm">
+        <div class="form-field">
+          <label for="buyerName">Full Name</label>
+          <input type="text" id="buyerName" placeholder="e.g. Aarav Sharma" required />
+        </div>
+        <div class="form-field">
+          <label for="buyerEmail">Email for Ebook Delivery</label>
+          <input type="email" id="buyerEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-field">
+          <label for="buyerPhone">WhatsApp Number (optional)</label>
+          <input type="tel" id="buyerPhone" placeholder="+91 98XXXXXXXX" />
+        </div>
         <div class="summary-box">
-          <div class="summary-line"><span>Items (${state.cart.length})</span><span>${formatAmount(subtotal)}</span></div>
-          ${discount > 0 ? `<div class="summary-line discount"><span>Promo (${state.promoCode})</span><span>−${formatAmount(discount)}</span></div>` : ''}
-          <div class="summary-total"><span>Demo Total</span><span>${formatAmount(total)}</span></div>
-          <button type="submit" class="btn btn-accent btn-lg full-width">Complete Demo Order</button>
+          <div class="summary-line"><span>Items (${state.cart.length})</span><span>${formatPrice(subtotal)}</span></div>
+          ${discount > 0 ? `<div class="summary-line discount"><span>Promo (${state.promoCode})</span><span>−${formatPrice(discount)}</span></div>` : ''}
+          <div class="summary-total"><span>Total</span><span>${formatPrice(total)}</span></div>
+          <button type="submit" class="btn btn-accent btn-lg full-width">Confirm Order</button>
           <button type="button" class="btn btn-outline full-width" id="backToCartBtn" style="margin-top:8px;">← Back to Bag</button>
         </div>
       </form>
     `;
-    document.getElementById('backToCartBtn').addEventListener('click', () => { state.drawerView = 'cart'; updateCartUI(); });
-    document.getElementById('demoCheckoutForm').addEventListener('submit', e => {
+    document.getElementById('backToCartBtn').addEventListener('click', () => {
+      state.drawerView = 'cart';
+      updateCartUI();
+    });
+    document.getElementById('checkoutForm').addEventListener('submit', e => {
       e.preventDefault();
       const name = document.getElementById('buyerName').value.trim();
       const email = document.getElementById('buyerEmail').value.trim();
       if (!name || !email) return;
       const orderId = `LCT-${Math.floor(1000 + Math.random() * 9000)}`;
-      state.lastOrder = { id: orderId, name, email, totalLabel: formatAmount(total), items: [...state.cart] };
+      state.lastOrder = {
+        id: orderId,
+        name,
+        email,
+        totalLabel: formatPrice(total),
+        items: [...state.cart]
+      };
       state.cart = [];
       state.promoCode = null;
       state.drawerView = 'receipt';
+      savePersistedState();
       renderAllTracks();
-      updateBundleButton();
+      updateBundleButtons();
       updateCartUI();
-      showToast(`Demo order ${orderId} confirmed!`);
+      showToast(`Order ${orderId} confirmed!`);
     });
     return;
   }
 
   drawerTitle.textContent = 'Your Reading Bag';
-  drawerSub.textContent = 'Instant PDF & EPUB demo delivery';
+  drawerSub.textContent = 'Instant PDF & EPUB access';
   if (!state.cart.length) {
     drawerBody.innerHTML = `
       <div class="cart-empty">
-        <p style="margin:0 0 16px;">Your reading bag is empty. Pick from Class 10th, Class 12th (CBSE or MP Board), or JEE Main.</p>
-        <button type="button" class="btn btn-primary" id="browseFromCartBtn">Browse Class 10th</button>
+        <p style="margin:0 0 18px;">Your reading bag is empty. Choose a section to browse study ebooks and PCM bundles.</p>
+        <div class="cart-empty-links">
+          <a href="class-10.html" class="btn btn-outline btn-sm">Class 10th</a>
+          <a href="class-12.html" class="btn btn-outline btn-sm">Class 12th</a>
+          <a href="jee-main.html" class="btn btn-primary btn-sm">JEE Main</a>
+        </div>
       </div>
     `;
-    document.getElementById('browseFromCartBtn').addEventListener('click', () => {
-      closeCart();
-      document.getElementById('class10').scrollIntoView({ behavior: 'smooth' });
-    });
     return;
   }
 
@@ -1007,25 +1304,39 @@ function updateCartUI() {
       <input type="text" id="promoInput" placeholder="Promo code" value="${state.promoCode || ''}" aria-label="Promo code" />
       <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Apply</button>
     </div>
-    <p class="promo-hint">Try <strong>CRACK20</strong> for 20% off your demo order.</p>
+    <p class="promo-hint">Use code <strong>CRACK20</strong> for 20% off your order.</p>
     <div class="summary-box">
-      <div class="summary-line"><span>Subtotal</span><span>${formatAmount(subtotal)}</span></div>
-      ${discount > 0 ? `<div class="summary-line discount"><span>Promo (${state.promoCode} · 20%)</span><span>−${formatAmount(discount)}</span></div>` : ''}
-      <div class="summary-total"><span>Total</span><span>${formatAmount(total)}</span></div>
-      <button type="button" class="btn btn-accent btn-lg full-width" id="proceedCheckoutBtn">Proceed to Demo Checkout</button>
+      <div class="summary-line"><span>Subtotal</span><span>${formatPrice(subtotal)}</span></div>
+      ${discount > 0 ? `<div class="summary-line discount"><span>Promo (${state.promoCode} · 20%)</span><span>−${formatPrice(discount)}</span></div>` : ''}
+      <div class="summary-total"><span>Total</span><span>${formatPrice(total)}</span></div>
+      <button type="button" class="btn btn-accent btn-lg full-width" id="proceedCheckoutBtn">Proceed to Checkout</button>
     </div>
   `;
-  drawerBody.querySelectorAll('[data-remove]').forEach(btn => btn.addEventListener('click', () => removeFromCart(btn.dataset.remove)));
+  drawerBody.querySelectorAll('[data-remove]').forEach(btn =>
+    btn.addEventListener('click', () => removeFromCart(btn.dataset.remove))
+  );
   document.getElementById('applyPromoBtn').addEventListener('click', () => {
     const code = document.getElementById('promoInput').value.trim().toUpperCase();
-    if (code === 'CRACK20') { state.promoCode = 'CRACK20'; showToast('CRACK20 applied — 20% off!'); updateCartUI(); }
-    else if (!code) { state.promoCode = null; updateCartUI(); }
-    else { showToast('Try code CRACK20 for 20% off.'); }
+    if (code === 'CRACK20') {
+      state.promoCode = 'CRACK20';
+      savePersistedState();
+      showToast('CRACK20 applied — 20% off!');
+      updateCartUI();
+    } else if (!code) {
+      state.promoCode = null;
+      savePersistedState();
+      updateCartUI();
+    } else {
+      showToast('Invalid code. Try CRACK20 for 20% off.');
+    }
   });
-  document.getElementById('proceedCheckoutBtn').addEventListener('click', () => { state.drawerView = 'checkout'; updateCartUI(); });
+  document.getElementById('proceedCheckoutBtn').addEventListener('click', () => {
+    state.drawerView = 'checkout';
+    updateCartUI();
+  });
 }
 
-// Per-section Board / Medium filter pills
+// Track filter pills (Class 10, Class 12, JEE Main)
 document.querySelectorAll('[data-track-filter]').forEach(group => {
   const trackId = group.dataset.trackFilter;
   group.addEventListener('click', e => {
@@ -1041,9 +1352,10 @@ document.querySelectorAll('[data-track-filter]').forEach(group => {
   });
 });
 
-// Delegated preview / add clicks on all 3 track grids
+// Delegated preview / add clicks on any track grid present on the page
 ['grid-class10', 'grid-class12', 'grid-jee'].forEach(gridId => {
   const el = document.getElementById(gridId);
+  if (!el) return;
   el.addEventListener('click', e => {
     const previewBtn = e.target.closest('[data-preview]');
     if (previewBtn) { openPreview(previewBtn.dataset.preview); return; }
@@ -1055,24 +1367,57 @@ document.querySelectorAll('[data-track-filter]').forEach(group => {
   });
 });
 
-document.getElementById('heroBookFan').addEventListener('click', e => {
-  const btn = e.target.closest('[data-preview]');
-  if (btn) openPreview(btn.dataset.preview);
+// Bundle buttons (on index.html and jee-main.html)
+document.querySelectorAll('[data-add-bundle]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const bundle = BUNDLES.find(b => b.id === btn.dataset.addBundle);
+    if (bundle) addToCart(bundle);
+  });
 });
 
-addBundleBtn.addEventListener('click', () => addToCart(BUNDLE));
-openCartBtn.addEventListener('click', openCart);
-closeCartBtn.addEventListener('click', closeCart);
-cartBackdrop.addEventListener('click', closeCart);
-closePreviewBtn.addEventListener('click', closePreview);
-previewModal.addEventListener('click', e => { if (e.target === previewModal) closePreview(); });
+// Hero book fan preview buttons
+const heroBookFan = document.getElementById('heroBookFan');
+if (heroBookFan) {
+  heroBookFan.addEventListener('click', e => {
+    const btn = e.target.closest('[data-preview]');
+    if (btn) openPreview(btn.dataset.preview);
+  });
+}
+
+// Mobile navigation drawer
+function closeMobileNav() {
+  if (!mobileNav || !mobileMenuBtn) return;
+  mobileNav.hidden = true;
+  mobileMenuBtn.setAttribute('aria-expanded', 'false');
+}
+
+if (mobileMenuBtn && mobileNav) {
+  mobileMenuBtn.addEventListener('click', () => {
+    const isHidden = mobileNav.hidden;
+    mobileNav.hidden = !isHidden;
+    mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+  });
+  mobileNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileNav));
+}
+
+// Global controls
+if (openCartBtn) openCartBtn.addEventListener('click', openCart);
+if (closeCartBtn) closeCartBtn.addEventListener('click', closeCart);
+if (cartBackdrop) cartBackdrop.addEventListener('click', closeCart);
+if (closePreviewBtn) closePreviewBtn.addEventListener('click', closePreview);
+if (previewModal) previewModal.addEventListener('click', e => { if (e.target === previewModal) closePreview(); });
+
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
-    if (!previewModal.hidden) closePreview();
-    else if (!cartDrawer.hidden) closeCart();
+    if (previewModal && !previewModal.hidden) closePreview();
+    else if (cartDrawer && !cartDrawer.hidden) closeCart();
+    else if (mobileNav && !mobileNav.hidden) closeMobileNav();
   }
 });
 
+// Initialize
 renderAllTracks();
-updateBundleButton();
+updateBundleButtons();
 updateCartUI();
+renderMath(document.body);
+window.addEventListener('load', () => renderMath(document.body));
