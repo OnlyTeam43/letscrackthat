@@ -513,7 +513,7 @@ const EBOOKS = [
     formats: ['PDF'],
     rating: 4.9,
     reviews: 1120,
-    priceINR: 199,
+    priceINR: 149,
     wasINR: 299,
     rawCover: false,
     coverClass: 'cover-systems',
@@ -565,7 +565,7 @@ const EBOOKS = [
     formats: ['PDF'],
     rating: 4.9,
     reviews: 1045,
-    priceINR: 199,
+    priceINR: 149,
     wasINR: 299,
     rawCover: false,
     coverClass: 'cover-chemistry cover-tint-navy',
@@ -617,7 +617,7 @@ const EBOOKS = [
     formats: ['PDF'],
     rating: 4.9,
     reviews: 1298,
-    priceINR: 199,
+    priceINR: 149,
     wasINR: 299,
     rawCover: false,
     coverClass: 'cover-calculus',
@@ -671,7 +671,7 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
     reviews: 892,
-    priceINR: 199,
+    priceINR: 149,
     wasINR: 299,
     rawCover: false,
     coverClass: 'cover-algorithms cover-tint-amber',
@@ -712,7 +712,7 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
     reviews: 814,
-    priceINR: 199,
+    priceINR: 149,
     wasINR: 299,
     rawCover: false,
     coverClass: 'cover-chemistry',
@@ -753,7 +753,7 @@ const EBOOKS = [
     formats: ['PDF', 'EPUB'],
     rating: 4.9,
     reviews: 940,
-    priceINR: 199,
+    priceINR: 149,
     wasINR: 299,
     rawCover: false,
     coverClass: 'cover-quant cover-tint-emerald',
@@ -784,8 +784,8 @@ const BUNDLES = [
     title: 'Complete PCM Combo — JEE Main 2027 (English)',
     subtitle: 'Last Boost Series · 3 Digital PDFs · 243 pages · 672 PYQs · 12 tests',
     category: 'Last Boost Combo · 3 Digital PDFs',
-    priceINR: 499,
-    wasINR: 597,
+    priceINR: 349,
+    wasINR: 447,
     image: 'assets/cover-calculus.jpg',
     isBundle: true,
     included: [
@@ -799,8 +799,8 @@ const BUNDLES = [
     title: 'JEE Main PCM Bundle — Hindi Medium / Hinglish (3 Books)',
     subtitle: 'Physics + Chemistry + Mathematics (Easy Hindi + English Terms)',
     category: 'JEE Main Bundle · 3 PCM Books',
-    priceINR: 499,
-    wasINR: 597,
+    priceINR: 349,
+    wasINR: 447,
     image: 'assets/cover-algorithms.jpg',
     isBundle: true,
     included: [
@@ -812,16 +812,16 @@ const BUNDLES = [
   {
     id: 'bundle-all-mastery',
     title: 'All-Track Combo (10th + 12th + JEE PCM English)',
-    subtitle: '10th CBSE Mastery (₹300) + 12th CBSE Maths (₹300) + JEE PCM Bundle (₹499)',
+    subtitle: '10th CBSE Mastery (₹300) + 12th CBSE Maths (₹300) + Complete PCM Combo (₹349)',
     category: 'All-Track Combo · 5 Ebooks',
     priceINR: 799,
-    wasINR: 1099,
+    wasINR: 949,
     image: 'assets/cover-10th-cbse-maths.jpg',
     isBundle: true,
     included: [
       'Class 10 All-Subject Board Mastery (₹300)',
       'Class 12 Maths Mastery + 8-Yr PYQs (₹300)',
-      'Complete PCM Combo — JEE Main 2027 (3 English PDFs · 243 pp, ₹499)'
+      'Complete PCM Combo — JEE Main 2027 (3 English PDFs · 243 pp, ₹349)'
     ]
   }
 ];
@@ -1325,6 +1325,15 @@ function updateCartUI() {
   }
 
   const { subtotal, discount, total } = computeTotals();
+  const enBoosterIds = ['jee-en-physics', 'jee-en-chemistry', 'jee-en-maths'];
+  const enInCart = state.cart.filter(item => enBoosterIds.includes(item.id));
+  const hasEnCombo = isInCart('bundle-jee-english');
+  const upgradeHtml = !hasEnCombo && enInCart.length === 2
+    ? `<div class="cart-upgrade-banner">
+        <span>You picked 2 Last Boost books (${formatPrice(298)}). Upgrade to all 3 PCM Boosters for just <strong>₹51 more</strong> (<strong>₹349</strong>)!</span>
+        <button type="button" class="btn btn-primary btn-sm" id="upgradeComboBtn">Upgrade to All 3 · ₹349</button>
+      </div>`
+    : '';
   drawerBody.innerHTML = `
     <div class="cart-items">
       ${state.cart.map(item => `
@@ -1341,6 +1350,7 @@ function updateCartUI() {
         </div>
       `).join('')}
     </div>
+    ${upgradeHtml}
     <div class="promo-row">
       <input type="text" id="promoInput" placeholder="Promo code" value="${state.promoCode || ''}" aria-label="Promo code" />
       <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Apply</button>
@@ -1353,6 +1363,19 @@ function updateCartUI() {
       <button type="button" class="btn btn-accent btn-lg full-width" id="proceedCheckoutBtn">Proceed to Checkout</button>
     </div>
   `;
+  const upgradeBtn = document.getElementById('upgradeComboBtn');
+  if (upgradeBtn) {
+    upgradeBtn.addEventListener('click', () => {
+      const combo = BUNDLES.find(b => b.id === 'bundle-jee-english');
+      state.cart = state.cart.filter(item => !enBoosterIds.includes(item.id));
+      if (combo && !isInCart(combo.id)) state.cart.push(combo);
+      savePersistedState();
+      renderAllTracks();
+      updateBundleButtons();
+      updateCartUI();
+      showToast('Upgraded to Complete PCM Combo (₹349)!');
+    });
+  }
   drawerBody.querySelectorAll('[data-remove]').forEach(btn =>
     btn.addEventListener('click', () => removeFromCart(btn.dataset.remove))
   );
@@ -1455,6 +1478,86 @@ document.addEventListener('keydown', e => {
     else if (mobileNav && !mobileNav.hidden) closeMobileNav();
   }
 });
+
+// Flexible "Pick Any 2 Books" (1 = ₹149, 2 = ₹298, 3 = ₹349 combo)
+const pairPanel = document.getElementById('pickTwoPanel');
+if (pairPanel) {
+  const pairBtns = Array.from(pairPanel.querySelectorAll('[data-pair-pick]'));
+  const pairTotalEl = document.getElementById('pairTotal');
+  const pairWasEl = document.getElementById('pairWas');
+  const pairNoteEl = document.getElementById('pairNote');
+  const pairAddBtn = document.getElementById('addPairBtn');
+  const selectedIds = new Set(['jee-en-physics', 'jee-en-chemistry']);
+
+  const syncPairUI = () => {
+    const count = selectedIds.size;
+    pairBtns.forEach(btn => {
+      const active = selectedIds.has(btn.dataset.pairPick);
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+    if (count === 0) {
+      pairTotalEl.textContent = '₹0';
+      pairWasEl.hidden = true;
+      pairNoteEl.textContent = 'Select 1, 2, or all 3 Digital PDFs above.';
+      pairAddBtn.textContent = 'Select Books';
+      pairAddBtn.disabled = true;
+    } else if (count === 1) {
+      pairTotalEl.textContent = '₹149';
+      pairWasEl.hidden = true;
+      pairNoteEl.textContent = '1 book selected (₹149). Pick another for ₹298, or all 3 for ₹349.';
+      pairAddBtn.textContent = 'Add 1 Book · ₹149';
+      pairAddBtn.disabled = false;
+    } else if (count === 2) {
+      pairTotalEl.textContent = '₹298';
+      pairWasEl.hidden = true;
+      pairNoteEl.textContent = '2 books selected (₹149 × 2). Add the 3rd for just ₹51 more (₹349 Combo)!';
+      pairAddBtn.textContent = 'Add Selected 2 Books · ₹298';
+      pairAddBtn.disabled = false;
+    } else {
+      pairTotalEl.textContent = '₹349';
+      pairWasEl.hidden = false;
+      pairWasEl.textContent = '₹447';
+      pairNoteEl.textContent = 'All 3 selected — Complete PCM Combo applied (Save ₹98)!';
+      pairAddBtn.textContent = 'Add Complete 3-Book Combo · ₹349';
+      pairAddBtn.disabled = false;
+    }
+  };
+
+  pairBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.pairPick;
+      if (selectedIds.has(id)) selectedIds.delete(id);
+      else selectedIds.add(id);
+      syncPairUI();
+    });
+  });
+
+  pairAddBtn.addEventListener('click', () => {
+    const ids = Array.from(selectedIds);
+    if (!ids.length) return;
+    if (ids.length === 3) {
+      const combo = BUNDLES.find(b => b.id === 'bundle-jee-english');
+      state.cart = state.cart.filter(item => !ids.includes(item.id));
+      if (combo && !isInCart(combo.id)) state.cart.push(combo);
+      showToast('Added Complete PCM Combo (₹349)!');
+    } else {
+      let addedCount = 0;
+      ids.forEach(id => {
+        const book = EBOOKS.find(b => b.id === id);
+        if (book && !isInCart(id)) { state.cart.push(book); addedCount++; }
+      });
+      showToast(addedCount > 0 ? `Added ${addedCount} book${addedCount > 1 ? 's' : ''} to your bag!` : 'Selected books are already in your bag.');
+    }
+    state.drawerView = 'cart';
+    savePersistedState();
+    renderAllTracks();
+    updateBundleButtons();
+    openCart();
+  });
+
+  syncPairUI();
+}
 
 // Initialize
 renderAllTracks();
