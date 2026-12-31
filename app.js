@@ -652,23 +652,23 @@ const EBOOKS = [
     drillA: String.raw`<strong>(3) \(13\)!</strong> Recover vertices \((1, 5), (4, 1), (4, 9)\) by adding two midpoints and subtracting the third. Weighting by opposite sides \(8, 5, 5\) gives \((h, k) = \left(\frac{8}{3}, 5\right)\), hence \(3h + k = 13\).`
   },
 
-  // ========== JEE MAIN · HINDI MEDIUM (HINGLISH — NOT PURE HINDI) PCM (3 BOOKS) ==========
+  // ========== JEE MAIN 2027 · HINDI MEDIUM BOOSTER KIT (3 BOOKS) ==========
   {
     id: 'jee-hi-physics',
     track: 'jee',
-    board: 'Hindi + English (Hinglish)',
-    boardLabel: 'हिन्दी + English (Hinglish)',
+    board: 'Hindi Medium',
+    boardLabel: 'Booster · Hindi Medium',
     boardClass: 'medium-hinglish',
     subject: 'Physics',
-    title: 'JEE Main Physics — Hindi + English (Hinglish)',
-    coverTitle: 'JEE Physics (Hinglish)',
-    subtitle: 'Easy Hindi explanation + exact English Physics terms.',
-    author: 'Hindi Medium · PCM Book 1',
-    category: 'JEE Main · Hinglish',
-    tier: 'PCM Book 1 of 3',
-    badge: 'Hinglish',
-    pages: 214,
-    formats: ['PDF', 'EPUB'],
+    title: '01. JEE Main 2027 – Physics Booster | Hindi Medium',
+    coverTitle: 'Physics Booster (Hindi)',
+    subtitle: '84 Pages | 20 Chapters · 222 PYQs · 4 Practice Tests.',
+    author: 'Hindi Medium Booster Kit · Book 01',
+    category: 'JEE Main 2027 · Hindi Medium',
+    tier: 'Book 01 of 03',
+    badge: 'Hindi Medium',
+    pages: 84,
+    formats: ['PDF'],
     rating: 4.9,
     reviews: 892,
     priceINR: 149,
@@ -676,19 +676,28 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-algorithms cover-tint-amber',
     image: 'assets/cover-algorithms.jpg',
-    summary: 'Pure difficult Hindi नहीं — easy Hindi explanation के साथ exact English technical terms (Force, Torque, Flux, Wave) और LaTeX formulas।',
+    summary: 'Physics में क्या पढ़ें और कहाँ से शुरुआत करें? Chapter-wise analysis, important formulas और selected PYQs के साथ अपनी preparation को सही direction दें।',
+    specs: [
+      '84 Pages | 20 Chapters',
+      '222 Previous Year Questions',
+      'Chapter-wise Weightage Analysis',
+      'Important Formulas & Quick Revision',
+      '122 Solved PYQs',
+      '4 Practice Tests with Answer Keys',
+      'Hindi Medium | Digital PDF'
+    ],
     formulaChip: String.raw`\(\vec{F} = \frac{d\vec{p}}{dt}, \quad \vec{\tau} = \vec{r} \times \vec{F}\)`,
     toc: [
-      '01. Kinematics, Projectile & Relative Velocity',
-      '02. Newton’s Laws, Friction & Work-Energy',
-      '03. Centre of Mass, Torque & Pure Rolling',
-      '04. Electrostatics, Gauss Law & Current',
-      '05. Magnetism, EMI & AC Resonance',
-      '06. Ray/Wave Optics & Modern Physics'
+      '01. Chapter-wise Weightage Analysis (January & April 2026)',
+      '02. High Weightage Chapters First (20 Chapters)',
+      '03. Important Formulas & Quick Revision',
+      '04. 222 Previous Year Questions (Hindi Medium)',
+      '05. 122 Solved PYQs with Clear Solutions',
+      '06. 4 Practice Tests with Answer Keys'
     ],
-    excerptTitle: 'Work-Energy Theorem कब Newton’s Laws से तेज़ है',
+    excerptTitle: 'Quick Revision — Core Formula Sheet Style',
     excerpt: [
-      'जब भी question में curved path पर initial और final height या spring compression दिया हो, Force integration छोड़ो और सीधे Work-Energy equation लिखो।'
+      'कम समय में Smart Revision और Focused Practice के लिए clean layout, visual weightage charts और LaTeX formulas।'
     ],
     callout: String.raw`\[K_i + U_i + W_{\text{non-cons}} = K_f + U_f, \qquad \vec{E} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r^2}\hat{r}\]`,
     drillQ: String.raw`अगर electron की Kinetic Energy \(K\) को 4 गुना कर दें, तो de Broglie wavelength \(\lambda\) कितनी होगी?`,
@@ -697,19 +706,19 @@ const EBOOKS = [
   {
     id: 'jee-hi-chemistry',
     track: 'jee',
-    board: 'Hindi + English (Hinglish)',
-    boardLabel: 'हिन्दी + English (Hinglish)',
+    board: 'Hindi Medium',
+    boardLabel: 'Booster · Hindi Medium',
     boardClass: 'medium-hinglish',
     subject: 'Chemistry',
-    title: 'JEE Main Chemistry — Hindi + English (Hinglish)',
-    coverTitle: 'JEE Chemistry (Hinglish)',
-    subtitle: 'Physical numericals & Organic mechanisms easy Hindi में।',
-    author: 'Hindi Medium · PCM Book 2',
-    category: 'JEE Main · Hinglish',
-    tier: 'PCM Book 2 of 3',
-    badge: 'Hinglish',
-    pages: 208,
-    formats: ['PDF', 'EPUB'],
+    title: '02. JEE Main 2027 – Chemistry Booster | Hindi Medium',
+    coverTitle: 'Chemistry Booster (Hindi)',
+    subtitle: '88 Pages | 20 Chapters · 225 PYQs · 4 Practice Tests.',
+    author: 'Hindi Medium Booster Kit · Book 02',
+    category: 'JEE Main 2027 · Hindi Medium',
+    tier: 'Book 02 of 03',
+    badge: 'Hindi Medium',
+    pages: 88,
+    formats: ['PDF'],
     rating: 4.9,
     reviews: 814,
     priceINR: 149,
@@ -717,19 +726,28 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-chemistry',
     image: 'assets/cover-chemistry.jpg',
-    summary: 'Physical, Inorganic और Organic — English reaction names (Aldol, SN1/SN2, CFT) के साथ सरल Hindi में concept clarity और numericals।',
+    summary: 'Physical, Organic और Inorganic Chemistry की focused revision करें। जानें किन chapters से सबसे ज्यादा questions आते हैं और उन्हीं से अपनी practice शुरू करें।',
+    specs: [
+      '88 Pages | 20 Chapters',
+      '225 Previous Year Questions',
+      'Chapter-wise Weightage Analysis',
+      'Important Reactions & Formulas',
+      '125 Solved PYQs',
+      '4 Practice Tests with Answer Keys',
+      'Hindi Medium | Digital PDF'
+    ],
     formulaChip: String.raw`\(pH = pK_a + \log\frac{[\text{Salt}]}{[\text{Acid}]}\)`,
     toc: [
-      '01. Mole Concept, Thermodynamics & Equilibrium',
-      '02. Ionic Equilibrium & Buffer (Henderson)',
-      '03. Chemical Kinetics & Electrochemistry',
-      '04. Chemical Bonding & Coordination (CFT)',
-      '05. GOC, Inductive/Resonance & Mechanisms',
-      '06. Named Reactions & Biomolecules'
+      '01. Chapter-wise Weightage Analysis (January & April 2026)',
+      '02. Physical, Organic & Inorganic Focus (20 Chapters)',
+      '03. Important Reactions & Formulas',
+      '04. 225 Previous Year Questions (Hindi Medium)',
+      '05. 125 Solved PYQs with Clear Solutions',
+      '06. 4 Practice Tests with Answer Keys'
     ],
-    excerptTitle: 'Buffer pH और Rate Constant की आसान ट्रिक',
+    excerptTitle: 'Quick Revision — Reaction & Formula Sheet Style',
     excerpt: [
-      'Acidic buffer questions में सीधे Henderson equation लगाओ — tough शुद्ध हिन्दी शब्दों के बिना exact exam terminology के साथ fast solve।'
+      'सही Chapters. सही Practice. बेहतर तैयारी। Mobile और Tablet friendly Digital PDF layout के साथ।'
     ],
     callout: String.raw`\[\text{pH} = \text{p}K_a + \log_{10}\!\left(\frac{[\text{Salt}]}{[\text{Acid}]}\right), \qquad t_{1/2} = \frac{0.693}{k}\]`,
     drillQ: 'First-order reaction की half-life (t₁/₂) क्या initial concentration पर depend करती है?',
@@ -738,19 +756,19 @@ const EBOOKS = [
   {
     id: 'jee-hi-maths',
     track: 'jee',
-    board: 'Hindi + English (Hinglish)',
-    boardLabel: 'हिन्दी + English (Hinglish)',
+    board: 'Hindi Medium',
+    boardLabel: 'Booster · Hindi Medium',
     boardClass: 'medium-hinglish',
     subject: 'Mathematics',
-    title: 'JEE Main Mathematics — Hindi + English (Hinglish)',
-    coverTitle: 'JEE Maths (Hinglish)',
-    subtitle: 'Calculus, Coordinate & Algebra — easy Hinglish tricks।',
-    author: 'Hindi Medium · PCM Book 3',
-    category: 'JEE Main · Hinglish',
-    tier: 'PCM Book 3 of 3',
-    badge: 'Hinglish',
-    pages: 232,
-    formats: ['PDF', 'EPUB'],
+    title: '03. JEE Main 2027 – Mathematics Booster | Hindi Medium',
+    coverTitle: 'Maths Booster (Hindi)',
+    subtitle: '71 Pages | 14 Units · 225 PYQs · 4 Practice Tests.',
+    author: 'Hindi Medium Booster Kit · Book 03',
+    category: 'JEE Main 2027 · Hindi Medium',
+    tier: 'Book 03 of 03',
+    badge: 'Hindi Medium',
+    pages: 71,
+    formats: ['PDF'],
     rating: 4.9,
     reviews: 940,
     priceINR: 149,
@@ -758,19 +776,28 @@ const EBOOKS = [
     rawCover: false,
     coverClass: 'cover-quant cover-tint-emerald',
     image: 'assets/cover-quant.jpg',
-    summary: 'Differentiation, Integration, Conics, Matrices व Vectors/3D — English math terms और आसान Hindi step explanations + LaTeX equations।',
+    summary: 'Maths में limited time को सही questions पर लगाएँ। High-weightage chapters, important formulas और exam-level PYQs के साथ अपनी problem-solving skills बेहतर बनाएँ।',
+    specs: [
+      '71 Pages | 14 Units',
+      '225 Previous Year Questions',
+      'Chapter-wise Weightage Analysis',
+      'Important Formulas & Concepts',
+      '125 Solved PYQs',
+      '4 Practice Tests with Answer Keys',
+      'Hindi Medium | Digital PDF'
+    ],
     formulaChip: String.raw`\(\int u\,dv = uv - \int v\,du\)`,
     toc: [
-      '01. Quadratic, Sequence & Binomial Shortcuts',
-      '02. Matrices, Determinants & System Solutions',
-      '03. Limits, Continuity & Derivatives (AOD)',
-      '04. Indefinite / Definite Integration (King Rule)',
-      '05. Straight Line, Circle, Parabola & Ellipse',
-      '06. Vectors, 3D Lines & Probability'
+      '01. Chapter-wise Weightage Analysis (January & April 2026)',
+      '02. High Weightage Units First (14 Units)',
+      '03. Important Formulas & Concepts (LaTeX)',
+      '04. 225 Previous Year Questions (Hindi Medium)',
+      '05. 125 Solved PYQs with Clear Solutions',
+      '06. 4 Practice Tests with Answer Keys'
     ],
-    excerptTitle: 'Definite Integration — King Property कब लगाएँ',
+    excerptTitle: 'Quick Revision — Concept & LaTeX Formula Style',
     excerpt: [
-      String.raw`जब भी integral में \(x\) के साथ \(\sin/\cos/\tan\) दिखे, पहले \(x \to (a+b-x)\) check करो — ज़्यादातर JEE Main questions 2 lines में simplify हो जाते हैं।`
+      'Visual charts, high-weightage chapter order और clean LaTeX formulas — कम समय में Smart Revision के लिए।'
     ],
     callout: String.raw`\[\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx, \qquad \frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx}\]`,
     drillQ: String.raw`Matrix \(A\) का order \(3\times 3\) हो और \(|A| = 5\), तो \(|\text{adj}(A)|\) कितना होगा?`,
@@ -796,17 +823,17 @@ const BUNDLES = [
   },
   {
     id: 'bundle-jee-hinglish',
-    title: 'JEE Main PCM Bundle — Hindi Medium / Hinglish (3 Books)',
-    subtitle: 'Physics + Chemistry + Mathematics (Easy Hindi + English Terms)',
-    category: 'JEE Main Bundle · 3 PCM Books',
+    title: 'JEE Main 2027 – Hindi Medium Booster Kit (3 PDFs)',
+    subtitle: 'कम समय में Smart Revision और Focused Practice के लिए। · 243 pages · 672 PYQs · 12 tests',
+    category: 'Hindi Medium Booster Kit · 3 Digital PDFs',
     priceINR: 349,
     wasINR: 447,
     image: 'assets/cover-algorithms.jpg',
     isBundle: true,
     included: [
-      'JEE Main Physics — Hinglish (214 pages)',
-      'JEE Main Chemistry — Hinglish (208 pages)',
-      'JEE Main Mathematics — Hinglish (232 pages)'
+      '01. JEE Main 2027 – Physics Booster | Hindi Medium (84 pp · 20 chapters · 222 PYQs · 4 tests)',
+      '02. JEE Main 2027 – Chemistry Booster | Hindi Medium (88 pp · 20 chapters · 225 PYQs · 4 tests)',
+      '03. JEE Main 2027 – Mathematics Booster | Hindi Medium (71 pp · 14 units · 225 PYQs · 4 tests)'
     ]
   },
   {
@@ -1326,12 +1353,31 @@ function updateCartUI() {
 
   const { subtotal, discount, total } = computeTotals();
   const enBoosterIds = ['jee-en-physics', 'jee-en-chemistry', 'jee-en-maths'];
+  const hiBoosterIds = ['jee-hi-physics', 'jee-hi-chemistry', 'jee-hi-maths'];
   const enInCart = state.cart.filter(item => enBoosterIds.includes(item.id));
-  const hasEnCombo = isInCart('bundle-jee-english');
-  const upgradeHtml = !hasEnCombo && enInCart.length === 2
+  const hiInCart = state.cart.filter(item => hiBoosterIds.includes(item.id));
+  let upgradeMeta = null;
+  if (!isInCart('bundle-jee-english') && enInCart.length === 2) {
+    upgradeMeta = {
+      ids: enBoosterIds,
+      bundleId: 'bundle-jee-english',
+      label: 'Upgrade to All 3 · ₹349',
+      text: `You picked 2 English Last Boost books (${formatPrice(298)}). Upgrade to all 3 PCM Boosters for just <strong>₹51 more</strong> (<strong>₹349</strong>)!`,
+      toast: 'Upgraded to Complete PCM Combo (₹349)!'
+    };
+  } else if (!isInCart('bundle-jee-hinglish') && hiInCart.length === 2) {
+    upgradeMeta = {
+      ids: hiBoosterIds,
+      bundleId: 'bundle-jee-hinglish',
+      label: 'Upgrade to Hindi Kit · ₹349',
+      text: `You picked 2 Hindi Medium Booster books (${formatPrice(298)}). Upgrade to all 3 PCM Boosters for just <strong>₹51 more</strong> (<strong>₹349</strong>)!`,
+      toast: 'Upgraded to Hindi Medium Booster Kit (₹349)!'
+    };
+  }
+  const upgradeHtml = upgradeMeta
     ? `<div class="cart-upgrade-banner">
-        <span>You picked 2 Last Boost books (${formatPrice(298)}). Upgrade to all 3 PCM Boosters for just <strong>₹51 more</strong> (<strong>₹349</strong>)!</span>
-        <button type="button" class="btn btn-primary btn-sm" id="upgradeComboBtn">Upgrade to All 3 · ₹349</button>
+        <span>${upgradeMeta.text}</span>
+        <button type="button" class="btn btn-primary btn-sm" id="upgradeComboBtn">${upgradeMeta.label}</button>
       </div>`
     : '';
   drawerBody.innerHTML = `
@@ -1364,16 +1410,16 @@ function updateCartUI() {
     </div>
   `;
   const upgradeBtn = document.getElementById('upgradeComboBtn');
-  if (upgradeBtn) {
+  if (upgradeBtn && upgradeMeta) {
     upgradeBtn.addEventListener('click', () => {
-      const combo = BUNDLES.find(b => b.id === 'bundle-jee-english');
-      state.cart = state.cart.filter(item => !enBoosterIds.includes(item.id));
+      const combo = BUNDLES.find(b => b.id === upgradeMeta.bundleId);
+      state.cart = state.cart.filter(item => !upgradeMeta.ids.includes(item.id));
       if (combo && !isInCart(combo.id)) state.cart.push(combo);
       savePersistedState();
       renderAllTracks();
       updateBundleButtons();
       updateCartUI();
-      showToast('Upgraded to Complete PCM Combo (₹349)!');
+      showToast(upgradeMeta.toast);
     });
   }
   drawerBody.querySelectorAll('[data-remove]').forEach(btn =>
@@ -1479,23 +1525,59 @@ document.addEventListener('keydown', e => {
   }
 });
 
-// Flexible "Pick Any 2 Books" (1 = ₹149, 2 = ₹298, 3 = ₹349 combo)
+// Flexible "Pick Any 2 Books" (English or Hindi Medium: 1 = ₹149, 2 = ₹298, 3 = ₹349 combo)
 const pairPanel = document.getElementById('pickTwoPanel');
 if (pairPanel) {
+  const pairMediumCatalog = {
+    en: {
+      bundleId: 'bundle-jee-english',
+      comboName: 'Complete PCM Combo (English)',
+      books: [
+        { slot: 'physics', id: 'jee-en-physics', title: '01. Physics Booster', meta: '83 pp · 20 units · 222 PYQs' },
+        { slot: 'chemistry', id: 'jee-en-chemistry', title: '02. Chemistry Booster', meta: '95 pp · 20 units · 225 PYQs' },
+        { slot: 'maths', id: 'jee-en-maths', title: '03. Mathematics Booster', meta: '65 pp · 14 units · 225 PYQs' }
+      ]
+    },
+    hi: {
+      bundleId: 'bundle-jee-hinglish',
+      comboName: 'Hindi Medium Booster Kit',
+      books: [
+        { slot: 'physics', id: 'jee-hi-physics', title: '01. Physics Booster (Hindi)', meta: '84 pp · 20 chapters · 222 PYQs' },
+        { slot: 'chemistry', id: 'jee-hi-chemistry', title: '02. Chemistry Booster (Hindi)', meta: '88 pp · 20 chapters · 225 PYQs' },
+        { slot: 'maths', id: 'jee-hi-maths', title: '03. Maths Booster (Hindi)', meta: '71 pp · 14 units · 225 PYQs' }
+      ]
+    }
+  };
+  let activeMedium = 'en';
+  const selectedSlots = new Set(['physics', 'chemistry']);
+  const pairTabs = Array.from(pairPanel.querySelectorAll('[data-pair-medium]'));
   const pairBtns = Array.from(pairPanel.querySelectorAll('[data-pair-pick]'));
   const pairTotalEl = document.getElementById('pairTotal');
   const pairWasEl = document.getElementById('pairWas');
   const pairNoteEl = document.getElementById('pairNote');
   const pairAddBtn = document.getElementById('addPairBtn');
-  const selectedIds = new Set(['jee-en-physics', 'jee-en-chemistry']);
 
   const syncPairUI = () => {
-    const count = selectedIds.size;
-    pairBtns.forEach(btn => {
-      const active = selectedIds.has(btn.dataset.pairPick);
+    const cfg = pairMediumCatalog[activeMedium];
+    pairTabs.forEach(tab => {
+      const isAct = tab.dataset.pairMedium === activeMedium;
+      tab.classList.toggle('active', isAct);
+      tab.setAttribute('aria-selected', String(isAct));
+    });
+    pairBtns.forEach((btn, idx) => {
+      const book = cfg.books[idx];
+      btn.dataset.pairPick = book.id;
+      btn.dataset.pairSlot = book.slot;
+      const copyEl = btn.querySelector('.pair-copy');
+      if (copyEl) {
+        copyEl.querySelector('strong').textContent = book.title;
+        copyEl.querySelector('span').textContent = book.meta;
+      }
+      const active = selectedSlots.has(book.slot);
       btn.classList.toggle('active', active);
       btn.setAttribute('aria-pressed', String(active));
     });
+    const count = selectedSlots.size;
     if (count === 0) {
       pairTotalEl.textContent = '₹0';
       pairWasEl.hidden = true;
@@ -1518,29 +1600,37 @@ if (pairPanel) {
       pairTotalEl.textContent = '₹349';
       pairWasEl.hidden = false;
       pairWasEl.textContent = '₹447';
-      pairNoteEl.textContent = 'All 3 selected — Complete PCM Combo applied (Save ₹98)!';
+      pairNoteEl.textContent = `All 3 selected — ${cfg.comboName} applied (Save ₹98)!`;
       pairAddBtn.textContent = 'Add Complete 3-Book Combo · ₹349';
       pairAddBtn.disabled = false;
     }
   };
 
+  pairTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      activeMedium = tab.dataset.pairMedium === 'hi' ? 'hi' : 'en';
+      syncPairUI();
+    });
+  });
+
   pairBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      const id = btn.dataset.pairPick;
-      if (selectedIds.has(id)) selectedIds.delete(id);
-      else selectedIds.add(id);
+      const slot = btn.dataset.pairSlot;
+      if (selectedSlots.has(slot)) selectedSlots.delete(slot);
+      else selectedSlots.add(slot);
       syncPairUI();
     });
   });
 
   pairAddBtn.addEventListener('click', () => {
-    const ids = Array.from(selectedIds);
+    const cfg = pairMediumCatalog[activeMedium];
+    const ids = cfg.books.filter(b => selectedSlots.has(b.slot)).map(b => b.id);
     if (!ids.length) return;
     if (ids.length === 3) {
-      const combo = BUNDLES.find(b => b.id === 'bundle-jee-english');
+      const combo = BUNDLES.find(b => b.id === cfg.bundleId);
       state.cart = state.cart.filter(item => !ids.includes(item.id));
       if (combo && !isInCart(combo.id)) state.cart.push(combo);
-      showToast('Added Complete PCM Combo (₹349)!');
+      showToast(`Added ${cfg.comboName} (₹349)!`);
     } else {
       let addedCount = 0;
       ids.forEach(id => {
